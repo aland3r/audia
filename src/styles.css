@@ -111,12 +111,17 @@ ul { list-style: none; margin: 0; padding: 0; }
 @media (min-width: 901px) {
   .pagina { height: 100vh; }
   .corpo-interno { height: 100%; }
-  .coluna-menu, .coluna-conteudo { overflow-y: auto; }
-  .coluna-menu { scrollbar-width: thin; scrollbar-color: #c3c3c3 transparent; }
+  .coluna-menu, .coluna-conteudo { overflow-y: auto; overflow-x: hidden; scrollbar-gutter: stable; }
 }
 
+/* Barras de rolagem iguais nas duas colunas (fina, cinza #c3c3c3, sem trilho) */
+.coluna-menu, .coluna-conteudo { scrollbar-width: thin; scrollbar-color: var(--cinza-num) transparent; }
+.coluna-menu::-webkit-scrollbar, .coluna-conteudo::-webkit-scrollbar { width: 7px; }
+.coluna-menu::-webkit-scrollbar-track, .coluna-conteudo::-webkit-scrollbar-track { background: transparent; }
+.coluna-menu::-webkit-scrollbar-thumb, .coluna-conteudo::-webkit-scrollbar-thumb { background: var(--cinza-num); border-radius: 7px; }
+
 /* Menu */
-.menu { width: 386px; padding: 16px 0; display: flex; flex-direction: column; gap: 11px; }
+.menu { width: 100%; max-width: 386px; min-width: 0; padding: 16px 0; display: flex; flex-direction: column; gap: 11px; }
 .menu-secoes { display: flex; flex-direction: column; gap: 8px; padding: 0 8px; }
 .menu-item { display: flex; align-items: center; gap: 24px; height: 32px; padding: 4px 0; font-size: 19px; line-height: 23px; letter-spacing: 0.38px; width: 100%; }
 .menu-prompts { display: flex; flex-direction: column; gap: 8px; }
