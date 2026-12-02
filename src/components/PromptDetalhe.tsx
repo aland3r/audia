@@ -10,7 +10,7 @@ const campos: { chave: "contexto" | "objetivo" | "expectativas" | "fonte"; rotul
   { chave: "fonte", rotulo: "FONTE" },
 ];
 
-// Frame 160:1363: blocos do prompt (rolam) e a barra de ações fixa embaixo (Frame 160:1371).
+// Frame 160:1363: faixa com o prompt escolhido (160:1591), blocos que rolam e barra de ações fixa (160:1371).
 export function PromptDetalhe({ prompt }: { prompt: Prompt }) {
   const [aviso, setAviso] = useState("");
 
@@ -27,11 +27,12 @@ export function PromptDetalhe({ prompt }: { prompt: Prompt }) {
 
   return (
     <>
+      <h2 className="prompt-titulo">{prompt.id} - {prompt.nome}</h2>
       <div className="conteudo-rolagem">
         <article className="prompt-detalhe" aria-label={prompt.nome}>
           {campos.map(({ chave, rotulo }) => (
             <section key={chave} className="bloco">
-              <h2 className="label">{rotulo}</h2>
+              <h3 className="label">{rotulo}</h3>
               <p>{prompt[chave]}</p>
             </section>
           ))}
