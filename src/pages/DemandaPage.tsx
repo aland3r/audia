@@ -4,24 +4,23 @@ import { DemandaMenu } from "../components/DemandaMenu";
 import { PromptDetalhe } from "../components/PromptDetalhe";
 import { demanda374, promptsDaDemanda } from "../mock/demanda-374";
 
-// Página audit-large: cabeçalho da demanda + menu lateral + detalhe do prompt.
+// Frame "audit-large" (Figma AUDIA v1.0, nó 86:141).
 export function DemandaPage() {
   const [selecionado, setSelecionado] = useState(promptsDaDemanda[0].id);
   const prompt = promptsDaDemanda.find((p) => p.id === selecionado)!;
 
   return (
-    <div className="app">
+    <div className="pagina">
       <div className="barra">
         <span className="marca">AUDIA</span>
         <button className="botao-menu" aria-label="Abrir menu">
-          <span />
-          <span />
+          <svg width="40" height="18" viewBox="0 0 40 18" fill="none" aria-hidden="true">
+            <path d="M0 1H40M0 17H40" stroke="#000" strokeWidth="2" />
+          </svg>
         </button>
       </div>
 
-      <div className="topo-demanda">
-        <DemandaCabecalho demanda={demanda374} />
-      </div>
+      <DemandaCabecalho demanda={demanda374} />
 
       <div className="corpo">
         <div className="corpo-interno">

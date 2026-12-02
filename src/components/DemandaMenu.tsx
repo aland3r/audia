@@ -1,12 +1,12 @@
 import { useState } from "react";
+import { Books, LightbulbFilament, Lightning, TreeStructure } from "@phosphor-icons/react";
 import type { Prompt } from "../types";
-import { IconeArtefatos, IconeChevron, IconeMateriais, IconeQuestoes, IconeRiscos } from "./Icones";
 
 const secoes = [
-  { nome: "Materiais", Icone: IconeMateriais },
-  { nome: "Riscos", Icone: IconeRiscos },
-  { nome: "Questões", Icone: IconeQuestoes },
-  { nome: "Artefatos", Icone: IconeArtefatos },
+  { nome: "Materiais", Icone: Books },
+  { nome: "Riscos", Icone: LightbulbFilament },
+  { nome: "Questões", Icone: Lightning },
+  { nome: "Artefatos", Icone: TreeStructure },
 ];
 
 interface Props {
@@ -22,35 +22,45 @@ export function DemandaMenu({ prompts, selecionado, onSelecionar }: Props) {
       <ul className="menu-secoes">
         {secoes.map(({ nome, Icone }) => (
           <li key={nome}>
-            <a href="#" onClick={(e) => e.preventDefault()}>
-              <Icone />
+            <button className="menu-item">
+              <Icone size={32} color="#343330" />
               <span>{nome}</span>
-            </a>
+            </button>
           </li>
         ))}
       </ul>
 
-      <button className="menu-prompts-toggle" aria-expanded={aberto} aria-controls="lista-prompts" onClick={() => setAberto(!aberto)}>
-        Prompts para esta demanda
-        <IconeChevron />
-      </button>
+      <div className="menu-prompts">
+        <button
+          className="menu-prompts-toggle"
+          aria-expanded={aberto}
+          aria-controls="lista-prompts"
+          onClick={() => setAberto(!aberto)}
+        >
+          Prompts para esta demanda
+          <svg width="18" height="9" viewBox="0 0 18 9" fill="none" aria-hidden="true">
+            <path d="M0.5 0.5L9 8L17.5 0.5" stroke="#000" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+        </button>
 
-      {aberto && (
-        <ul id="lista-prompts" className="prompts">
-          {prompts.map((p) => (
-            <li key={p.id}>
-              <button
-                className="prompt-card"
-                aria-current={p.id === selecionado ? "true" : undefined}
-                onClick={() => onSelecionar(p.id)}
-              >
-                <span className="prompt-id">{p.id}</span>
-                <span className="prompt-nome">{p.nome}</span>
-              </button>
-            </li>
-          ))}
-        </ul>
-      )}
+        {aberto && (
+          <ul id="lista-prompts" className="prompt-lista">
+            {prompts.map((p) => (
+              <li key={p.id}>
+                <button
+                  className="prompt"
+                  aria-current={p.id === selecionado ? "true" : undefined}
+                  onClick={() => onSelecionar(p.id)}
+                >
+                  <span className="prompt-id">{p.id}</span>
+                  <span className="prompt-nome">{p.nome}</span>
+                  <span className="prompt-alca" aria-hidden="true" />
+                </button>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
     </nav>
   );
 }

@@ -1,10 +1,11 @@
 import type { Prompt } from "../types";
 
-const campos: { chave: keyof Prompt; rotulo: string }[] = [
-  { chave: "contexto", rotulo: "Contexto" },
-  { chave: "objetivo", rotulo: "Objetivo" },
-  { chave: "fonte", rotulo: "Fonte" },
-  { chave: "expectativas", rotulo: "Expectativas" },
+// Ordem do Figma: Contexto, Objetivo, Expectativas, Fonte.
+const campos: { chave: "contexto" | "objetivo" | "expectativas" | "fonte"; rotulo: string }[] = [
+  { chave: "contexto", rotulo: "CONTEXTO" },
+  { chave: "objetivo", rotulo: "OBJETIVO" },
+  { chave: "expectativas", rotulo: "EXPECTATIVAS" },
+  { chave: "fonte", rotulo: "FONTE" },
 ];
 
 export function PromptDetalhe({ prompt }: { prompt: Prompt }) {
