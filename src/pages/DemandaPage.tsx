@@ -1,0 +1,38 @@
+import { useState } from "react";
+import { DemandaCabecalho } from "../components/DemandaCabecalho";
+import { DemandaMenu } from "../components/DemandaMenu";
+import { PromptDetalhe } from "../components/PromptDetalhe";
+import { demanda374, promptsDaDemanda } from "../mock/demanda-374";
+
+// Página audit-large: cabeçalho da demanda + menu lateral + detalhe do prompt.
+export function DemandaPage() {
+  const [selecionado, setSelecionado] = useState(promptsDaDemanda[0].id);
+  const prompt = promptsDaDemanda.find((p) => p.id === selecionado)!;
+
+  return (
+    <div className="app">
+      <div className="barra">
+        <span className="marca">AUDIA</span>
+        <button className="botao-menu" aria-label="Abrir menu">
+          <span />
+          <span />
+        </button>
+      </div>
+
+      <div className="topo-demanda">
+        <DemandaCabecalho demanda={demanda374} />
+      </div>
+
+      <div className="corpo">
+        <div className="corpo-interno">
+          <aside className="coluna-menu">
+            <DemandaMenu prompts={promptsDaDemanda} selecionado={selecionado} onSelecionar={setSelecionado} />
+          </aside>
+          <main className="coluna-conteudo">
+            <PromptDetalhe prompt={prompt} />
+          </main>
+        </div>
+      </div>
+    </div>
+  );
+}
