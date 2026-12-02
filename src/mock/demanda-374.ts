@@ -1,4 +1,4 @@
-import type { Demanda, Prompt } from "../types";
+import type { Demanda, Prompt, Usuario } from "../types";
 import textos from "./textos-prompts.json";
 
 // Dados mockados. Textos dos prompts: base CAUD de estudos preliminares
@@ -37,3 +37,9 @@ export const promptsDaDemanda: Prompt[] = nomes.map(([id, nome]) => ({
   nome,
   ...(textos as Textos)[String(id)],
 }));
+
+export const usuarioLogado: Usuario = {
+  nome: "ALANDER MENEZES ARANTES DE ÁVILA",
+  unidade: "Estúdio de Inovação",
+  papel: "Administrador",
+};

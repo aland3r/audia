@@ -18,3 +18,9 @@ export interface Prompt {
   fonte: string;
   expectativas: string;
 }
+
+export interface Usuario {
+  nome: string;
+  unidade: string;
+  papel: string;
+}
