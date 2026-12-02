@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { Books, LightbulbFilament, Lightning, TreeStructure } from "@phosphor-icons/react";
 import type { Prompt } from "../types";
 
@@ -16,7 +15,6 @@ interface Props {
 }
 
 export function DemandaMenu({ prompts, selecionado, onSelecionar }: Props) {
-  const [aberto, setAberto] = useState(true);
   return (
     <nav className="menu" aria-label="Seções da demanda">
       <ul className="menu-secoes">
@@ -31,20 +29,9 @@ export function DemandaMenu({ prompts, selecionado, onSelecionar }: Props) {
       </ul>
 
       <div className="menu-prompts">
-        <button
-          className="menu-prompts-toggle"
-          aria-expanded={aberto}
-          aria-controls="lista-prompts"
-          onClick={() => setAberto(!aberto)}
-        >
-          Prompts para esta demanda
-          <svg width="18" height="9" viewBox="0 0 18 9" fill="none" aria-hidden="true">
-            <path d="M0.5 0.5L9 8L17.5 0.5" stroke="#000" strokeLinecap="round" strokeLinejoin="round" />
-          </svg>
-        </button>
+        <p className="menu-prompts-titulo" id="titulo-prompts">Prompts para este planejamento:</p>
 
-        {aberto && (
-          <ul id="lista-prompts" className="prompt-lista">
+        <ul className="prompt-lista" aria-labelledby="titulo-prompts">
             {prompts.map((p) => (
               <li key={p.id}>
                 <button
@@ -58,8 +45,7 @@ export function DemandaMenu({ prompts, selecionado, onSelecionar }: Props) {
                 </button>
               </li>
             ))}
-          </ul>
-        )}
+        </ul>
       </div>
     </nav>
   );

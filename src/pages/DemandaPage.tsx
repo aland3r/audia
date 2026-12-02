@@ -3,6 +3,7 @@ import { DemandaCabecalho } from "../components/DemandaCabecalho";
 import { DemandaMenu } from "../components/DemandaMenu";
 import { MenuLateral } from "../components/MenuLateral";
 import { PromptDetalhe } from "../components/PromptDetalhe";
+import logoTce from "../assets/logo-tce-pr.png";
 import { demanda374, promptsDaDemanda, usuarioLogado } from "../mock/demanda-374";
 
 const demandas = new Map([[demanda374.id, demanda374]]);
@@ -24,7 +25,7 @@ export function DemandaPage() {
   return (
     <div className="pagina">
       <div className="barra">
-        <span />
+        <img className="logo" src={logoTce} alt="TCE-PR" width={160} height={61} />
         <span className="marca">AUDIA</span>
         <button
           className="botao-menu"
