@@ -1,4 +1,4 @@
-import { useId, useState, type ReactNode } from "react";
+import { useId, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { CaretLineDown } from "@phosphor-icons/react";
 import { inerte } from "./inerte";
 import type { Demanda } from "../types";
@@ -22,6 +22,19 @@ interface Props {
 export function DemandaCabecalho({ demanda, onBuscar }: Props) {
   const [aberto, setAberto] = useState(false);
   const idDetalhes = useId();
+  const interno = useRef<HTMLDivElement>(null);
+  const [alturaAberta, setAlturaAberta] = useState(0);
+
+  // Mede a altura do conteúdo para a máscara abrir até o fim (e acompanhar mudanças de largura).
+  useLayoutEffect(() => {
+    const el = interno.current;
+    if (!el) return;
+    const medir = () => setAlturaAberta(el.scrollHeight);
+    medir();
+    const obs = new ResizeObserver(medir);
+    obs.observe(el);
+    return () => obs.disconnect();
+  }, []);
 
   return (
     <header className={`demanda${aberto ? " aberta" : ""}`}>
@@ -36,9 +49,10 @@ export function DemandaCabecalho({ demanda, onBuscar }: Props) {
         <BuscaDemanda onBuscar={onBuscar} />
       </div>
 
-      {/* Máscara: a altura abre e fecha; o conteúdo fica parado e é revelado. */}
-      <div className="demanda-mascara" id={idDetalhes} aria-hidden={!aberto} {...inerte(!aberto)}>
-        <div className="demanda-mascara-interno">
+      {/* Máscara: só a altura anima. O corte fica na borda de baixo, colada na linha divisória;
+          o conteúdo fica parado e é revelado de cima para baixo. A faixa da seta flutua por cima. */}
+      <div className="demanda-mascara" style={{ height: aberto ? alturaAberta : undefined }}>
+        <div ref={interno} className="demanda-mascara-interno" id={idDetalhes} aria-hidden={!aberto} {...inerte(!aberto)}>
           <div className="demanda-meta">
             <dl className="meta-coluna">
               <Campo rotulo="Objetivo" alinharTopo>
@@ -59,17 +73,17 @@ export function DemandaCabecalho({ demanda, onBuscar }: Props) {
             </dl>
           </div>
         </div>
-      </div>
 
-      <button
-        className="demanda-alternar"
-        aria-expanded={aberto}
-        aria-controls={idDetalhes}
-        aria-label={aberto ? "Recolher dados da demanda" : "Mostrar dados da demanda"}
-        onClick={() => setAberto(!aberto)}
-      >
-        <CaretLineDown size={24} color="#343330" className="demanda-seta" />
-      </button>
+        <button
+          className="demanda-alternar"
+          aria-expanded={aberto}
+          aria-controls={idDetalhes}
+          aria-label={aberto ? "Recolher dados da demanda" : "Mostrar dados da demanda"}
+          onClick={() => setAberto(!aberto)}
+        >
+          <CaretLineDown size={24} color="#343330" className="demanda-seta" />
+        </button>
+      </div>
     </header>
   );
 }

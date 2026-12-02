@@ -39,12 +39,12 @@ ul { list-style: none; margin: 0; padding: 0; }
 .demanda-numero { font-size: 42px; font-weight: 700; line-height: 40px; }
 .demanda-nome { font-size: 42px; font-weight: 500; color: var(--titulo); line-height: normal; }
 
-/* Máscara: só a altura anima (grid 0fr -> 1fr). Sem opacidade, sem sobreposição:
-   o corpo abaixo é empurrado junto, como uma câmera descendo. */
-.demanda-mascara { display: grid; grid-template-rows: 0fr; transition: grid-template-rows var(--mov); }
-.demanda.aberta .demanda-mascara { grid-template-rows: 1fr; }
-.demanda-mascara-interno { min-height: 0; overflow: hidden; }
-.demanda-meta { display: flex; gap: 16px; align-items: flex-start; font-size: 17px; padding-top: 24px; }
+/* Máscara: altura de 24px (só a faixa da seta) fechada; aberta, a altura medida do conteúdo.
+   Só a altura anima: sem opacidade, sem sobreposição, o corpo abaixo desce junto. */
+.demanda-mascara { position: relative; height: 24px; overflow: hidden; transition: height var(--mov); }
+/* Fechado: sem gap (o conteúdo fica abaixo da área visível). Aberto: 24px de gap, dados e a faixa da seta colada embaixo. */
+.demanda-mascara-interno { padding: 24px 0; }
+.demanda-meta { display: flex; gap: 16px; align-items: flex-start; font-size: 17px; }
 .meta-coluna { margin: 0; flex: 1 0 0; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
 .meta-coluna-direita { align-self: stretch; justify-content: space-between; }
 .campo { display: flex; gap: 72px; align-items: center; line-height: normal; }
@@ -57,7 +57,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 .chip { background: var(--cinza-chip); padding: 4px 8px; border-radius: 4px; white-space: nowrap; }
 
 /* Seta (CaretLineDown): faixa de sombra no hover (Variant3) e quando aberto (Variant2) */
-.demanda-alternar { position: relative; width: 100%; height: 24px; margin-top: 24px; display: flex; align-items: center; justify-content: center; }
+.demanda-alternar { position: absolute; left: 0; right: 0; bottom: 0; height: 24px; display: flex; align-items: center; justify-content: center; background: transparent; }
 .demanda-alternar::before { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0,0.09));
   -webkit-mask-image: linear-gradient(to right, transparent, #000 50%, transparent); mask-image: linear-gradient(to right, transparent, #000 50%, transparent);
   visibility: hidden; }
