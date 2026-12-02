@@ -22,11 +22,11 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 ul { list-style: none; margin: 0; padding: 0; }
 :focus-visible { outline: 2px solid var(--preto); outline-offset: 2px; }
 
-.pagina { min-height: 100%; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.pagina { min-height: 100%; display: flex; flex-direction: column; align-items: center; }
 @media (prefers-reduced-motion: reduce) { :root { --mov: 1ms linear; } }
 
 /* Barra (Frame 88): 54px, marca centralizada */
-.barra { width: 100%; height: 54px; padding: 0 40px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; flex: none; background: var(--branco); }
+.barra { width: 100%; height: 54px; padding: 0 40px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; flex: none; background: var(--branco); margin-bottom: 16px; }
 .marca { font-size: 36px; font-weight: 700; letter-spacing: 0.72px; line-height: normal; }
 .botao-menu { justify-self: end; height: 48px; display: flex; align-items: center; }
 
@@ -60,9 +60,12 @@ ul { list-style: none; margin: 0; padding: 0; }
 .demanda-alternar { position: relative; width: 100%; height: 24px; margin-top: 24px; display: flex; align-items: center; justify-content: center; }
 .demanda-alternar::before { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0,0.09));
   -webkit-mask-image: linear-gradient(to right, transparent, #000 50%, transparent); mask-image: linear-gradient(to right, transparent, #000 50%, transparent);
-  transform: scaleY(0); transform-origin: bottom; transition: transform var(--mov); }
-.demanda-alternar:hover::before, .demanda.aberta .demanda-alternar::before { transform: scaleY(1); }
-.demanda-seta { position: relative; transition: transform var(--mov); }
+  visibility: hidden; }
+/* Brilho: instantâneo no hover (sem transição) e fixo enquanto aberto */
+.demanda-alternar:hover::before, .demanda-alternar:focus-visible::before, .demanda.aberta .demanda-alternar::before { visibility: visible; }
+/* Ícone: some fora do hover; no hover aparece um pouco depois do brilho */
+.demanda-seta { position: relative; opacity: 0; transition: transform var(--mov); }
+.demanda-alternar:hover .demanda-seta, .demanda-alternar:focus-visible .demanda-seta { opacity: 1; transition: transform var(--mov), opacity 160ms ease-out 120ms; }
 .demanda.aberta .demanda-seta { transform: rotate(180deg); }
 
 /* Busca (Frame 71): círculo de 48px que estica até o campo */
