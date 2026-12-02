@@ -56,17 +56,19 @@ ul { list-style: none; margin: 0; padding: 0; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .chip { background: var(--cinza-chip); padding: 4px 8px; border-radius: 4px; white-space: nowrap; }
 
-/* Seta (CaretLineDown): faixa de sombra no hover (Variant3) e quando aberto (Variant2) */
+/* Seta (CaretLineDown): barra clicável colada na divisória */
 .demanda-alternar { position: absolute; left: 0; right: 0; bottom: 0; height: 24px; display: flex; align-items: center; justify-content: center; background: transparent; }
 .demanda-alternar::before { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0,0.09));
   -webkit-mask-image: linear-gradient(to right, transparent, #000 50%, transparent); mask-image: linear-gradient(to right, transparent, #000 50%, transparent);
   visibility: hidden; }
-/* Brilho: instantâneo no hover (sem transição) e fixo enquanto aberto */
-.demanda-alternar:hover::before, .demanda-alternar:focus-visible::before, .demanda.aberta .demanda-alternar::before { visibility: visible; }
-/* Ícone: some fora do hover; no hover aparece um pouco depois do brilho */
+/* Brilho: só com o cursor na barra (onde fica o clique), instantâneo. Fora do hover, aberto ou fechado, tudo branco. */
+.demanda-alternar:hover::before, .demanda-alternar:focus-visible::before { visibility: visible; }
+/* Ícone: aparece com o cursor em qualquer parte do cabeçalho, um pouco depois; some ao sair */
 .demanda-seta { position: relative; opacity: 0; transition: transform var(--mov); }
-.demanda-alternar:hover .demanda-seta, .demanda-alternar:focus-visible .demanda-seta { opacity: 1; transition: transform var(--mov), opacity 160ms ease-out 120ms; }
+.demanda:hover .demanda-seta, .demanda-alternar:focus-visible .demanda-seta { opacity: 1; transition: transform var(--mov), opacity 160ms ease-out 120ms; }
 .demanda.aberta .demanda-seta { transform: rotate(180deg); }
+/* Telas de toque não têm hover: a seta fica sempre visível */
+@media (hover: none) { .demanda-seta { opacity: 1; } }
 
 /* Busca (Frame 71): círculo de 48px que estica até o campo */
 .busca { position: relative; flex: none; height: 48px; width: 48px; border-radius: 80px; background: var(--cinza-busca); display: flex; align-items: center; overflow: hidden; transition: width var(--mov), padding var(--mov); padding: 8px; }
