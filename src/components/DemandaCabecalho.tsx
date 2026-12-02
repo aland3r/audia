@@ -41,7 +41,7 @@ export function DemandaCabecalho({ demanda, onBuscar }: Props) {
       <div className="demanda-topo">
         <h1 className="demanda-titulo">
           <span className="demanda-id">
-            <span className="eyebrow">DEMANDA</span>
+            <span className="label">Demanda</span>
             <span className="demanda-numero">{demanda.id}</span>
           </span>
           <span className="demanda-nome">{demanda.titulo}</span>

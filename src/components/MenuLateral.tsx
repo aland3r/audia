@@ -43,9 +43,11 @@ export function MenuLateral({ aberto, usuario, onFechar }: Props) {
         </ul>
         <div className="menu-lateral-usuario">
           <div className="usuario-dados">
-            <p className="usuario-nome">{usuario.nome}</p>
-            <p>{usuario.unidade}</p>
-            <p>{usuario.papel}</p>
+            <div className="usuario-identidade">
+              <p className="usuario-nome">{usuario.nome}</p>
+              <p>{usuario.unidade}</p>
+            </div>
+            <p className="label">{usuario.papel}</p>
           </div>
           <button className="usuario-sair">Sair</button>
         </div>

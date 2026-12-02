@@ -7,7 +7,7 @@
   --cinza-chip: #dadada;
   --cinza-busca: #d9d9d9;
   --cinza-num: #c3c3c3;
-  --cinza-sel: #929292;
+  --cinza-sel: #6b6b6b;
   --linha: #c4c4c4;
   --font: "Neue Montreal", "Geist", "Helvetica Neue", Arial, sans-serif;
   --font-rotulo: "Inter", "Helvetica Neue", Arial, sans-serif;
@@ -35,7 +35,8 @@ ul { list-style: none; margin: 0; padding: 0; }
 .demanda-topo { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .demanda-titulo { margin: 0; display: flex; align-items: flex-end; gap: 52px; font-weight: inherit; min-width: 0; }
 .demanda-id { display: flex; flex-direction: column; align-items: center; gap: 2px; }
-.eyebrow { font-family: var(--font-rotulo); font-size: 14px; letter-spacing: 1.12px; line-height: normal; }
+/* Estilo "label" do Figma: Inter 15, altura de linha 100%, espaçamento 8%, caixa alta */
+.label { font-family: var(--font-rotulo); font-size: 15px; font-weight: 400; line-height: 1; letter-spacing: 0.08em; text-transform: uppercase; }
 .demanda-numero { font-size: 42px; font-weight: 700; line-height: 40px; }
 .demanda-nome { font-size: 42px; font-weight: 500; color: var(--titulo); line-height: normal; }
 
@@ -93,7 +94,8 @@ ul { list-style: none; margin: 0; padding: 0; }
 .menu-lateral-opcoes a { color: inherit; text-decoration: none; }
 .menu-lateral-opcoes a:hover { text-decoration: underline; text-underline-offset: 6px; }
 .menu-lateral-usuario { display: flex; flex-direction: column; align-items: flex-end; gap: 40px; width: 196px; font-family: var(--font-rotulo); font-size: 17px; }
-.usuario-dados { width: 100%; display: flex; flex-direction: column; gap: 8px; }
+.usuario-dados { width: 100%; display: flex; flex-direction: column; gap: 16px; }
+.usuario-identidade { display: flex; flex-direction: column; gap: 8px; }
 .usuario-dados p { margin: 0; line-height: normal; }
 .usuario-dados .usuario-nome { font-weight: 600; line-height: 24px; }
 .usuario-sair { font-weight: 500; color: inherit; }
@@ -101,9 +103,9 @@ ul { list-style: none; margin: 0; padding: 0; }
 
 /* Corpo */
 .corpo { width: 100%; flex: 1; min-height: 0; border-top: 1px solid var(--linha); display: flex; justify-content: center; }
-.corpo-interno { width: 100%; max-width: 1275px; padding: 0 32px; display: flex; align-items: stretch; }
-.coluna-menu { width: 395px; flex: none; padding-right: 6px; border-right: 1px solid var(--linha); }
-.coluna-conteudo { flex: 1 0 0; min-width: 0; padding: 24px 32px; }
+.corpo-interno { width: 100%; max-width: 1440px; padding: 0 40px; display: flex; align-items: stretch; }
+.coluna-menu { width: 411px; flex: none; padding-right: 16px; border-right: 1px solid var(--linha); }
+.coluna-conteudo { flex: 1 0 0; min-width: 0; padding: 24px 0 24px 40px; }
 
 /* Rolagem independente em telas largas */
 @media (min-width: 901px) {
@@ -124,14 +126,15 @@ ul { list-style: none; margin: 0; padding: 0; }
 .prompt { width: 100%; display: flex; align-items: center; gap: 16px; padding: 8px 16px; border-radius: 9px; background: var(--cinza-bloco); font-size: 17px; line-height: 23px; letter-spacing: 0.34px; }
 .prompt:hover { background: #dcdcdc; }
 .prompt[aria-current="true"] { background: var(--cinza-sel); color: var(--branco); }
+.prompt[aria-current="true"] .prompt-nome { font-weight: 500; }
 .prompt-id { flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 8px; background: var(--cinza-num); color: var(--preto); font-weight: 500; }
 .prompt-nome { flex: 1 0 0; min-width: 0; }
 .prompt-alca { flex: none; width: 8px; height: 32px; }
 
 /* Detalhe do prompt */
 .prompt-detalhe { display: flex; flex-direction: column; gap: 16px; }
-.bloco { width: 100%; max-width: 609px; background: var(--cinza-bloco); border-radius: 24px; padding: 24px; display: flex; flex-direction: column; gap: 10px; }
-.bloco h2 { margin: 0; font-family: var(--font-rotulo); font-size: 14px; font-weight: 400; letter-spacing: 1.12px; line-height: normal; }
+.bloco { width: 100%; background: var(--cinza-bloco); border-radius: 24px; padding: 24px; display: flex; flex-direction: column; gap: 10px; }
+.bloco h2 { margin: 0; }
 .bloco p { margin: 0; font-size: 17px; line-height: 23px; letter-spacing: 0.34px; overflow-wrap: anywhere; }
 
 /* Telas menores que o frame */
@@ -141,7 +144,7 @@ ul { list-style: none; margin: 0; padding: 0; }
   .meta-coluna { width: auto; flex: 1 1 0; }
   .campo { gap: 24px; }
   .sem-quebra { white-space: normal; }
-  .coluna-menu { width: 320px; }
+  .coluna-menu { width: 336px; }
   .menu { width: 100%; }
 }
 @media (max-width: 900px) {

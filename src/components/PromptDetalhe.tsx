@@ -13,7 +13,7 @@ export function PromptDetalhe({ prompt }: { prompt: Prompt }) {
     <article className="prompt-detalhe" aria-label={prompt.nome}>
       {campos.map(({ chave, rotulo }) => (
         <section key={chave} className="bloco">
-          <h2>{rotulo}</h2>
+          <h2 className="label">{rotulo}</h2>
           <p>{prompt[chave]}</p>
         </section>
       ))}
