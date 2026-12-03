@@ -3,7 +3,7 @@ import { X } from "@phosphor-icons/react";
 import { inerte } from "./inerte";
 import type { Usuario } from "../types";
 
-const opcoes = ["Demandas", "Estudos", "Prompts", "Avaliações"];
+const opcoes = ["Demandas", "Prompts", "Avaliações"];
 
 interface Props {
   aberto: boolean;
