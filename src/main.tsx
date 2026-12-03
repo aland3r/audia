@@ -1,5 +1,6 @@
 import { StrictMode, useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
+import { HomePage } from "./pages/HomePage";
 import { DemandaPage } from "./pages/DemandaPage";
 import { PromptPage } from "./pages/PromptPage";
 import { ListaPromptsPage } from "./pages/ListaPromptsPage";
@@ -8,41 +9,36 @@ import { promptsDaDemanda } from "./mock/demanda-374";
 import { promptsDoCatalogo } from "./mock/catalogo";
 import "./styles.css";
 
-// Rotas por hash (funciona no GitHub Pages): #/ = demanda, #/prompts = lista de prompts,
-// #/prompt/:id = detalhamento do prompt, #/auditorias = lista de auditorias.
-function rotaAtual() {
-  const m = window.location.hash.match(/^#\/prompt\/(\d+)/);
-  return m ? Number(m[1]) : null;
-}
-const naLista = () => /^#\/prompts\/?(\?|$)/.test(window.location.hash);
-const nasAuditorias = () => /^#\/auditorias\/?$/.test(window.location.hash);
+// Rotas por hash (funciona no GitHub Pages):
+// #/ = home, #/demanda/:id = detalhamento da demanda, #/auditorias = lista de auditorias,
+// #/prompts = lista de prompts, #/prompt/:id = detalhamento do prompt.
+const hash = () => window.location.hash;
 
 function App() {
-  const [promptAberto, setPromptAberto] = useState(rotaAtual);
-  const [lista, setLista] = useState(naLista);
-  const [auditorias, setAuditorias] = useState(nasAuditorias);
+  const [rota, setRota] = useState(hash);
   const [selecionado, setSelecionado] = useState(promptsDaDemanda[0].id);
 
   useEffect(() => {
     const mudou = () => {
-      setPromptAberto(rotaAtual());
-      setLista(naLista());
-      setAuditorias(nasAuditorias());
+      setRota(hash());
       window.scrollTo(0, 0);
     };
     window.addEventListener("hashchange", mudou);
     return () => window.removeEventListener("hashchange", mudou);
   }, []);
 
-  const prompt = promptAberto != null ? promptsDoCatalogo.find((p) => p.id === promptAberto) : undefined;
+  const idPrompt = rota.match(/^#\/prompt\/(\d+)/)?.[1];
+  const prompt = idPrompt ? promptsDoCatalogo.find((p) => p.id === Number(idPrompt)) : undefined;
   useEffect(() => {
     // Só os prompts da demanda podem ficar selecionados no menu da demanda.
     if (prompt && promptsDaDemanda.some((p) => p.id === prompt.id)) setSelecionado(prompt.id);
   }, [prompt]);
 
-  if (auditorias) return <ListaAuditoriasPage />;
-  if (lista) return <ListaPromptsPage />;
-  return prompt ? <PromptPage prompt={prompt} /> : <DemandaPage selecionado={selecionado} onSelecionar={setSelecionado} />;
+  if (prompt) return <PromptPage prompt={prompt} />;
+  if (/^#\/prompts\/?(\?|$)/.test(rota)) return <ListaPromptsPage />;
+  if (/^#\/auditorias\/?$/.test(rota)) return <ListaAuditoriasPage />;
+  if (/^#\/demanda\/\d+/.test(rota)) return <DemandaPage selecionado={selecionado} onSelecionar={setSelecionado} />;
+  return <HomePage />;
 }
 
 createRoot(document.getElementById("root")!).render(

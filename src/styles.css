@@ -257,3 +257,27 @@ a.prompt { color: inherit; text-decoration: none; }
   .auditoria-objeto { width: auto; flex: 1 1 100%; order: 1; }
   .auditoria-numero { line-height: 23px; }
 }
+
+/* Home (home-large, nó 12:73) */
+.home { width: 100%; max-width: 1217px; padding: 57px 40px 64px; display: flex; flex-direction: column; gap: 41px; }
+.home-topo { display: flex; align-items: flex-end; justify-content: space-between; gap: 48px; }
+.home-saudacao { width: 510px; max-width: 100%; display: flex; flex-direction: column; gap: 41px; color: var(--titulo); font-weight: 500; line-height: normal; }
+.home-saudacao h1 { margin: 0; font-size: 42px; font-weight: 500; }
+.home-saudacao p { margin: 0; font-size: 36px; }
+.home-busca { flex: none; width: 350px; display: flex; flex-direction: column; font-family: var(--font-rotulo); color: var(--preto); }
+.home-busca label { font-size: 20px; margin-bottom: 15px; }
+.home-busca input { height: 65px; padding: 0 16px; border: 1px solid var(--preto); border-radius: 8px; background: var(--branco); font: inherit; font-size: 20px; color: var(--preto); }
+.home-busca input:focus-visible { outline: 2px solid var(--preto); outline-offset: 1px; }
+.home-busca p { margin: 8px 0 0; font-size: 16px; }
+.home-busca .home-erro { color: #b3261e; }
+.home-recentes { display: flex; flex-direction: column; gap: 22px; }
+.home-recentes h2 { margin: 0; font-family: var(--font-rotulo); font-size: 20px; font-weight: 400; color: var(--preto); }
+.home-recentes-lista { gap: 16px; }
+@media (max-width: 900px) {
+  .home { padding: 32px 16px 48px; gap: 32px; }
+  .home-topo { flex-direction: column; align-items: stretch; gap: 32px; }
+  .home-saudacao { width: auto; gap: 16px; }
+  .home-saudacao h1 { font-size: 32px; }
+  .home-saudacao p { font-size: 26px; }
+  .home-busca { width: 100%; }
+}
