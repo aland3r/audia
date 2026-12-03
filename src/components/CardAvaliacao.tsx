@@ -1,6 +1,13 @@
 import { linkDoPrompt } from "../lib/prompt";
 import type { Avaliacao } from "../mock/avaliacoes";
 
+// Utilidade = documentos muito relevantes (VR) entre os que o Copilot trouxe.
+function utilidade(docs?: string[]) {
+  if (!docs) return "Sem resposta";
+  const vr = docs.filter((d) => d === "VR").length;
+  return `${vr} de ${docs.length} VR`;
+}
+
 // Barra da nota (1–5): a parte escura mostra a nota; sem nota, fica só o trilho.
 function Barra({ nota }: { nota?: number }) {
   return (
@@ -26,15 +33,15 @@ export function CardAvaliacao({ a }: { a: Avaliacao }) {
         <dl className="card-av-medidas">
           <div>
             <dt>Utilidade</dt>
-            <dd><span className="card-av-chip">{a.utilidade ?? "sem resposta"}</span></dd>
+            <dd><span className="card-av-chip">{utilidade(a.documentos)}</span></dd>
           </div>
           <div>
-            <dt>Especificidade</dt>
-            <dd><Barra nota={a.especificidade} /></dd>
+            <dt>Corretude</dt>
+            <dd><Barra nota={a.corretude} /></dd>
           </div>
           <div>
-            <dt>Confiabilidade</dt>
-            <dd><Barra nota={a.confiabilidade} /></dd>
+            <dt>Restrições</dt>
+            <dd><Barra nota={a.restricoes} /></dd>
           </div>
         </dl>
         <div className="card-av-rodape">

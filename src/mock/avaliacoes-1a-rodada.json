@@ -1,0 +1,242 @@
+[
+ {
+  "id": 74,
+  "data": "2026-04-17",
+  "auditor": "Luciana Tiemi Kadowaki Katto",
+  "prompt": 31,
+  "corretude": 5,
+  "legibilidade": 5,
+  "restricoes": 5,
+  "documentos": [
+   "VR",
+   "VR"
+  ]
+ },
+ {
+  "id": 69,
+  "data": "2026-04-17",
+  "auditor": "Luciana Tiemi Kadowaki Katto",
+  "prompt": 25,
+  "corretude": 5,
+  "legibilidade": 5,
+  "restricoes": 5,
+  "documentos": [
+   "VR",
+   "VR",
+   "VR"
+  ]
+ },
+ {
+  "id": 64,
+  "data": "2026-04-17",
+  "auditor": "Luciana Tiemi Kadowaki Katto",
+  "prompt": 23,
+  "corretude": 5,
+  "legibilidade": 5,
+  "restricoes": 5,
+  "documentos": [
+   "VR"
+  ]
+ },
+ {
+  "id": 59,
+  "data": "2026-04-17",
+  "auditor": "Luciana Tiemi Kadowaki Katto",
+  "prompt": 21,
+  "corretude": 2,
+  "legibilidade": 5,
+  "restricoes": 2,
+  "documentos": [
+   "VI",
+   "VI",
+   "VI"
+  ]
+ },
+ {
+  "id": 53,
+  "data": "2026-04-17",
+  "auditor": "Luciana Tiemi Kadowaki Katto",
+  "prompt": 19,
+  "corretude": 3,
+  "legibilidade": 5,
+  "restricoes": 4,
+  "documentos": [
+   "VI"
+  ]
+ },
+ {
+  "id": 47,
+  "data": "2026-04-17",
+  "auditor": "Luciana Tiemi Kadowaki Katto",
+  "prompt": 17,
+  "corretude": 5,
+  "legibilidade": 5,
+  "restricoes": 5,
+  "documentos": [
+   "VR",
+   "VI"
+  ]
+ },
+ {
+  "id": 44,
+  "data": "2026-04-17",
+  "auditor": "Luciana Tiemi Kadowaki Katto",
+  "prompt": 13,
+  "corretude": 5,
+  "legibilidade": 5,
+  "restricoes": 5,
+  "documentos": [
+   "VR",
+   "VR",
+   "VR",
+   "VR",
+   "VI",
+   "VR",
+   "VR",
+   "VR",
+   "VI"
+  ]
+ },
+ {
+  "id": 41,
+  "data": "2026-04-17",
+  "auditor": "Nayara do Amaral Carpes",
+  "prompt": 27,
+  "corretude": 5,
+  "legibilidade": 5,
+  "restricoes": 5,
+  "documentos": [
+   "VR",
+   "VR"
+  ]
+ },
+ {
+  "id": 35,
+  "data": "2026-04-17",
+  "auditor": "Luciana Tiemi Kadowaki Katto",
+  "prompt": 11,
+  "corretude": 5,
+  "legibilidade": 5,
+  "restricoes": 5,
+  "documentos": [
+   "VR",
+   "VR",
+   "VR"
+  ]
+ },
+ {
+  "id": 31,
+  "data": "2026-04-17",
+  "auditor": "Luciana Tiemi Kadowaki Katto",
+  "prompt": 7,
+  "corretude": 5,
+  "legibilidade": 5,
+  "restricoes": 5,
+  "documentos": [
+   "VR",
+   "VR",
+   "VR",
+   "VI",
+   "VR",
+   "VR",
+   "VR",
+   "VR",
+   "VR"
+  ]
+ },
+ {
+  "id": 26,
+  "data": "2026-04-17",
+  "auditor": "Nayara do Amaral Carpes",
+  "prompt": 17,
+  "corretude": 2,
+  "legibilidade": 2,
+  "restricoes": 2,
+  "documentos": [
+   "I"
+  ]
+ },
+ {
+  "id": 24,
+  "data": "2026-04-17",
+  "auditor": "Nayara do Amaral Carpes",
+  "prompt": 11,
+  "corretude": 1,
+  "legibilidade": 3,
+  "restricoes": 1,
+  "documentos": [
+   "I",
+   "I",
+   "I"
+  ]
+ },
+ {
+  "id": 23,
+  "data": "2026-04-17",
+  "auditor": "Luciana Tiemi Kadowaki Katto",
+  "prompt": 1,
+  "corretude": 5,
+  "legibilidade": 5,
+  "restricoes": 5,
+  "documentos": [
+   "VR",
+   "VR",
+   "VR",
+   "VR",
+   "VI",
+   "VR",
+   "VR",
+   "VR",
+   "VR",
+   "VR",
+   "VR",
+   "VI",
+   "VI",
+   "VI",
+   "VI",
+   "VI",
+   "VR",
+   "VR",
+   "VR",
+   "VR"
+  ]
+ },
+ {
+  "id": 21,
+  "data": "2026-04-17",
+  "auditor": "Nayara do Amaral Carpes",
+  "prompt": 5,
+  "corretude": 3,
+  "legibilidade": 3,
+  "restricoes": 3,
+  "documentos": [
+   "VI"
+  ]
+ },
+ {
+  "id": 18,
+  "data": "2026-04-17",
+  "auditor": "Nayara do Amaral Carpes",
+  "prompt": 13,
+  "corretude": 5,
+  "legibilidade": 5,
+  "restricoes": 5,
+  "documentos": [
+   "VR",
+   "VR"
+  ]
+ },
+ {
+  "id": 17,
+  "data": "2026-04-17",
+  "auditor": "Nayara do Amaral Carpes",
+  "prompt": 1,
+  "corretude": 5,
+  "legibilidade": 5,
+  "restricoes": 5,
+  "documentos": [
+   "VR",
+   "I"
+  ]
+ }
+]
