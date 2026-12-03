@@ -72,6 +72,7 @@ function DetalheConcluida({ a }: { a: Concluida }) {
           {vrDe(a.documentos)} de {a.documentos.length} marcados VR ·{" "}
           {contagem.filter(([, q]) => q > 0).map(([n, q]) => `${q} ${n}`).join(", ")}
         </p>
+        <p className="av-legenda">VR = válido e relevante · VI = válido, mas irrelevante · I = irrelevante</p>
         <ol className="av-docs">
           {a.documentos.map((d, i) => (
             <li key={i} className="av-doc">

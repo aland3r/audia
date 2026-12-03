@@ -360,3 +360,4 @@ a.card-av:hover .card-av-corpo { background: #cfcfcf; }
   .av-nota { grid-template-columns: 1fr; gap: 6px; }
   .av-contexto dt { width: auto; }
 }
+.bloco .av-legenda { font-size: 14px; color: var(--titulo); }
