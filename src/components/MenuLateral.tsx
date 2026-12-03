@@ -5,7 +5,7 @@ import type { Usuario } from "../types";
 
 // Avaliações ainda não tem tela.
 const opcoes = [
-  { nome: "Demandas", href: "#/" },
+  { nome: "Demandas", href: "#/auditorias" },
   { nome: "Prompts", href: "#/prompts" },
   { nome: "Avaliações", href: undefined },
 ];
