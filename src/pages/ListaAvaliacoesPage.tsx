@@ -2,7 +2,7 @@ import { CardAvaliacao } from "../components/CardAvaliacao";
 import { Topo } from "../components/Topo";
 import { avaliacoes } from "../mock/avaliacoes";
 
-// Frame 163 (nó 192:2615): lista de avaliações em cards.
+// Frame 163 (nó 192:2615): lista de avaliações em cards. Agendadas primeiro, depois as concluídas mais recentes.
 export function ListaAvaliacoesPage() {
   return (
     <div className="pagina-lista">

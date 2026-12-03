@@ -1,6 +1,15 @@
 import { linkDoPrompt } from "../lib/prompt";
 import type { Avaliacao } from "../mock/avaliacoes";
 
+// Barra da nota (1–5): a parte escura mostra a nota; sem nota, fica só o trilho.
+function Barra({ nota }: { nota?: number }) {
+  return (
+    <span className="card-av-barra" role="img" aria-label={nota ? `${nota} de 5` : "Sem nota"}>
+      {nota ? <span className="card-av-barra-nota" style={{ width: `${nota * 20}%` }} /> : null}
+    </span>
+  );
+}
+
 // Componente "PromptCard" (variantes concluded e due), frame 192:2615.
 export function CardAvaliacao({ a }: { a: Avaliacao }) {
   const conteudo = (
@@ -21,11 +30,11 @@ export function CardAvaliacao({ a }: { a: Avaliacao }) {
           </div>
           <div>
             <dt>Especificidade</dt>
-            <dd><span className="card-av-barra" /></dd>
+            <dd><Barra nota={a.especificidade} /></dd>
           </div>
           <div>
             <dt>Confiabilidade</dt>
-            <dd><span className="card-av-barra" /></dd>
+            <dd><Barra nota={a.confiabilidade} /></dd>
           </div>
         </dl>
         <div className="card-av-rodape">
@@ -41,7 +50,7 @@ export function CardAvaliacao({ a }: { a: Avaliacao }) {
       </div>
     </>
   );
-  // A concluída abre o prompt avaliado; a agendada ainda não tem prompt.
+  // Abre o prompt avaliado; sem prompt definido, o card não é link.
   return a.prompt ? (
     <a className="card-av" href={linkDoPrompt(a.prompt.id)}>{conteudo}</a>
   ) : (

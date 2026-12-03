@@ -10,8 +10,8 @@ export function Topo() {
   return (
     <>
       <div className="barra">
-        <a href="#/" aria-label="Início"><img className="logo" src={logoTce} alt="TCE-PR" width={160} height={61} /></a>
-        <span className="marca">AUDIA</span>
+        <img className="logo" src={logoTce} alt="TCE-PR" width={160} height={61} />
+        <a className="marca" href="#/" aria-label="AUDIA, página inicial">AUDIA</a>
         <button className="botao-menu" aria-label="Abrir menu" aria-expanded={menuAberto} onClick={() => setMenuAberto(true)}>
           <svg width="40" height="18" viewBox="0 0 40 18" fill="none" aria-hidden="true">
             <path d="M0 1H40M0 17H40" stroke="#000" strokeWidth="2" />
