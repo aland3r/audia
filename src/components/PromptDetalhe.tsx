@@ -27,7 +27,10 @@ export function PromptDetalhe({ prompt }: { prompt: Prompt }) {
 
   return (
     <>
-      <h2 className="prompt-titulo">{prompt.id} - {prompt.nome}</h2>
+      <h2 className="prompt-titulo">
+        <span className="prompt-titulo-num">{prompt.id}</span>
+        <span className="prompt-titulo-nome">{prompt.nome}</span>
+      </h2>
       <div className="conteudo-rolagem">
         <article className="prompt-detalhe" aria-label={prompt.nome}>
           {campos.map(({ chave, rotulo }) => (
