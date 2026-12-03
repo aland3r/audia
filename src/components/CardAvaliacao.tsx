@@ -1,56 +1,50 @@
 import { linkDoPrompt } from "../lib/prompt";
-import { nomeDoPrompt, type Avaliacao } from "../mock/avaliacoes";
+import type { Avaliacao } from "../mock/avaliacoes";
 
-function Nota({ rotulo, valor }: { rotulo: string; valor: number }) {
-  return (
-    <div className="nota">
-      <dt>{rotulo}</dt>
-      <dd>
-        <span className="nota-pontos" aria-hidden="true">
-          {[1, 2, 3, 4, 5].map((n) => (
-            <span key={n} className={n <= valor ? "cheio" : undefined} />
-          ))}
-        </span>
-        <span className="nota-valor">{valor}/5</span>
-      </dd>
-    </div>
-  );
-}
-
-// Card da lista de avaliações (frame 191:2451). Duas variantes: feita (minificha) e agendada (data).
+// Componente "PromptCard" (variantes concluded e due), frame 192:2615.
 export function CardAvaliacao({ a }: { a: Avaliacao }) {
-  return (
-    <a className={`card-avaliacao ${a.situacao}`} href={linkDoPrompt(a.promptId)}>
-      <div className="card-avaliacao-topo">
-        <span className="label">{a.situacao === "feita" ? "Avaliada" : "Agendada"}</span>
-        <span className="card-avaliacao-demanda">Demanda {a.demandaId}</span>
+  const conteudo = (
+    <>
+      <div className="card-av-topo">
+        <span>{a.situacao === "concluida" ? "Concluída" : "Agendada"}</span>
+        <span className="card-av-data">{a.data}</span>
       </div>
-
-      <div className="card-avaliacao-prompt">
-        <span className="card-avaliacao-num">{a.promptId}</span>
-        <span className="card-avaliacao-nome">{nomeDoPrompt(a.promptId)}</span>
-      </div>
-
-      {a.situacao === "feita" ? (
-        <dl className="card-avaliacao-notas">
-          <Nota rotulo="Especificidade" valor={a.especificidade} />
-          <Nota rotulo="Confiabilidade" valor={a.confiabilidade} />
-          <div className="nota">
-            <dt>Usaria</dt>
-            <dd className="nota-valor">{a.usaria ? "Sim" : "Não"}</dd>
+      <div className="card-av-corpo">
+        <div className="card-av-prompt">
+          <span className="card-av-num">{a.prompt?.id ?? "—"}</span>
+          <span className="card-av-nome">{a.prompt?.nome ?? "Prompt a ser definido"}</span>
+        </div>
+        <dl className="card-av-medidas">
+          <div>
+            <dt>Utilidade</dt>
+            <dd><span className="card-av-chip">{a.utilidade ?? "sem resposta"}</span></dd>
+          </div>
+          <div>
+            <dt>Especificidade</dt>
+            <dd><span className="card-av-barra" /></dd>
+          </div>
+          <div>
+            <dt>Confiabilidade</dt>
+            <dd><span className="card-av-barra" /></dd>
           </div>
         </dl>
-      ) : (
-        <p className="card-avaliacao-agenda">
-          <span className="card-avaliacao-data">{a.data}</span>
-          <span>{a.hora}</span>
-        </p>
-      )}
-
-      <p className="card-avaliacao-rodape">
-        <span>{a.avaliador}</span>
-        {a.situacao === "feita" && <span>{a.data}</span>}
-      </p>
-    </a>
+        <div className="card-av-rodape">
+          <div className="card-av-pessoa">
+            <span>{a.auditor ?? "<Nome do Auditor>"}</span>
+            <span>{a.unidade ?? "<Unidade>"}</span>
+          </div>
+          <div className="card-av-demanda">
+            <span className="card-av-demanda-rotulo">Demanda</span>
+            <span className="card-av-demanda-num">{a.demandaId ?? "—"}</span>
+          </div>
+        </div>
+      </div>
+    </>
+  );
+  // A concluída abre o prompt avaliado; a agendada ainda não tem prompt.
+  return a.prompt ? (
+    <a className="card-av" href={linkDoPrompt(a.prompt.id)}>{conteudo}</a>
+  ) : (
+    <div className="card-av">{conteudo}</div>
   );
 }

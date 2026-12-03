@@ -282,27 +282,30 @@ a.prompt { color: inherit; text-decoration: none; }
   .home-busca { width: 100%; }
 }
 
-/* Lista de avaliações (assessment-list-large, nó 191:2451) */
-.avaliacoes-pagina { width: 100%; max-width: 1440px; padding: 80px 76px 64px; display: flex; flex-direction: column; gap: 42px; }
-.avaliacoes-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 24px; }
-.card-avaliacao { height: 264px; padding: 20px; border-radius: 8px; background: var(--cinza-busca); color: var(--titulo); text-decoration: none; display: flex; flex-direction: column; gap: 16px; }
-.card-avaliacao:hover { background: #cfcfcf; }
-.card-avaliacao-topo { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-.card-avaliacao-demanda { font-size: 15px; }
-.card-avaliacao-prompt { display: flex; align-items: flex-start; gap: 12px; }
-.card-avaliacao-num { flex: none; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; border-radius: 6px; background: var(--cinza-num); font-weight: 500; }
-.card-avaliacao-nome { font-size: 17px; font-weight: 500; line-height: 23px; letter-spacing: 0.34px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.card-avaliacao-notas { margin: 0; display: flex; flex-direction: column; gap: 6px; font-size: 15px; }
-.nota { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-.nota dt { color: var(--titulo); }
-.nota dd { margin: 0; display: flex; align-items: center; gap: 8px; }
-.nota-pontos { display: flex; gap: 3px; }
-.nota-pontos span { width: 10px; height: 10px; border-radius: 50%; border: 1px solid var(--titulo); }
-.nota-pontos span.cheio { background: var(--titulo); }
-.nota-valor { font-weight: 500; min-width: 28px; text-align: right; }
-.card-avaliacao-agenda { margin: 0; display: flex; flex-direction: column; gap: 2px; font-size: 17px; }
-.card-avaliacao-data { font-size: 32px; font-weight: 700; line-height: 1.1; }
-.card-avaliacao-rodape { margin: auto 0 0; display: flex; justify-content: space-between; gap: 8px; font-size: 14px; }
+/* Lista de avaliações (Frame 163, nó 192:2615) */
+.avaliacoes-pagina { width: 100%; max-width: 1368px; padding: 16px 40px 64px; display: flex; flex-direction: column; gap: 24px; }
+.avaliacoes-filtro { margin: 0; color: var(--texto-forte); font-size: 17px; line-height: 23px; letter-spacing: 0.34px; }
+.avaliacoes-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(264px, 1fr)); gap: 24px; }
+.card-av { height: 264px; display: flex; flex-direction: column; color: var(--preto); text-decoration: none; }
+.card-av-topo { flex: none; height: 40px; padding: 8px 16px; display: flex; align-items: center; justify-content: space-between; border-radius: 8px 8px 0 0; background: #424242; color: var(--branco); font-weight: 500; font-size: 17px; line-height: 23px; letter-spacing: 0.34px; white-space: nowrap; }
+.card-av-data { font-size: 14px; letter-spacing: 0.28px; }
+.card-av-corpo { flex: 1; min-height: 0; padding: 8px 16px; display: flex; flex-direction: column; gap: 16px; border-radius: 0 0 8px 8px; background: var(--cinza-busca); }
+a.card-av:hover .card-av-corpo { background: #cfcfcf; }
+.card-av-prompt { display: flex; align-items: center; gap: 16px; }
+.card-av-num { flex: none; width: 48px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 8px; background: var(--cinza-num); color: var(--titulo); font-weight: 500; font-size: 17px; line-height: 23px; letter-spacing: 0.34px; opacity: 0.88; }
+.card-av-nome { flex: 1; min-width: 0; font-size: 15px; line-height: 18px; letter-spacing: 0.3px; }
+.card-av-medidas { margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.card-av-medidas > div { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.card-av-medidas dt { font-size: 14px; line-height: 18px; letter-spacing: 0.28px; }
+.card-av-medidas dd { margin: 0; width: 135px; display: flex; align-items: center; }
+.card-av-chip { padding: 2px 4px; border-radius: 2px; background: #bababa; color: var(--titulo); font-weight: 500; font-size: 12.8px; letter-spacing: 0.512px; text-transform: capitalize; white-space: nowrap; }
+.card-av-barra { display: block; width: 100%; height: 8px; border-radius: 80px; background: #afaeae; }
+.card-av-rodape { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.card-av-pessoa { display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: normal; min-width: 0; }
+.card-av-pessoa span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card-av-demanda { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.card-av-demanda-rotulo { color: var(--titulo); font-weight: 500; font-size: 12.8px; letter-spacing: 1.024px; text-transform: uppercase; }
+.card-av-demanda-num { height: 28px; color: #565656; font-weight: 700; font-size: 32px; line-height: 32px; letter-spacing: 1.92px; }
 @media (max-width: 900px) {
-  .avaliacoes-pagina { padding: 32px 16px 48px; gap: 24px; }
+  .avaliacoes-pagina { padding: 24px 16px 48px; }
 }
