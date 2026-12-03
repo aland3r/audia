@@ -3,11 +3,10 @@ import { X } from "@phosphor-icons/react";
 import { inerte } from "./inerte";
 import type { Usuario } from "../types";
 
-// Avaliações ainda não tem tela.
 const opcoes = [
   { nome: "Demandas", href: "#/auditorias" },
   { nome: "Prompts", href: "#/prompts" },
-  { nome: "Avaliações", href: undefined },
+  { nome: "Avaliações", href: "#/avaliacoes" },
 ];
 
 interface Props {

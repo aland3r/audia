@@ -281,3 +281,28 @@ a.prompt { color: inherit; text-decoration: none; }
   .home-saudacao p { font-size: 26px; }
   .home-busca { width: 100%; }
 }
+
+/* Lista de avaliações (assessment-list-large, nó 191:2451) */
+.avaliacoes-pagina { width: 100%; max-width: 1440px; padding: 80px 76px 64px; display: flex; flex-direction: column; gap: 42px; }
+.avaliacoes-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 24px; }
+.card-avaliacao { height: 264px; padding: 20px; border-radius: 8px; background: var(--cinza-busca); color: var(--titulo); text-decoration: none; display: flex; flex-direction: column; gap: 16px; }
+.card-avaliacao:hover { background: #cfcfcf; }
+.card-avaliacao-topo { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.card-avaliacao-demanda { font-size: 15px; }
+.card-avaliacao-prompt { display: flex; align-items: flex-start; gap: 12px; }
+.card-avaliacao-num { flex: none; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; border-radius: 6px; background: var(--cinza-num); font-weight: 500; }
+.card-avaliacao-nome { font-size: 17px; font-weight: 500; line-height: 23px; letter-spacing: 0.34px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.card-avaliacao-notas { margin: 0; display: flex; flex-direction: column; gap: 6px; font-size: 15px; }
+.nota { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.nota dt { color: var(--titulo); }
+.nota dd { margin: 0; display: flex; align-items: center; gap: 8px; }
+.nota-pontos { display: flex; gap: 3px; }
+.nota-pontos span { width: 10px; height: 10px; border-radius: 50%; border: 1px solid var(--titulo); }
+.nota-pontos span.cheio { background: var(--titulo); }
+.nota-valor { font-weight: 500; min-width: 28px; text-align: right; }
+.card-avaliacao-agenda { margin: 0; display: flex; flex-direction: column; gap: 2px; font-size: 17px; }
+.card-avaliacao-data { font-size: 32px; font-weight: 700; line-height: 1.1; }
+.card-avaliacao-rodape { margin: auto 0 0; display: flex; justify-content: space-between; gap: 8px; font-size: 14px; }
+@media (max-width: 900px) {
+  .avaliacoes-pagina { padding: 32px 16px 48px; gap: 24px; }
+}
