@@ -6,13 +6,15 @@ import { PromptPage } from "./pages/PromptPage";
 import { ListaPromptsPage } from "./pages/ListaPromptsPage";
 import { ListaAuditoriasPage } from "./pages/ListaAuditoriasPage";
 import { ListaAvaliacoesPage } from "./pages/ListaAvaliacoesPage";
+import { AvaliacaoPage } from "./pages/AvaliacaoPage";
+import { avaliacoes } from "./mock/avaliacoes";
 import { promptsDaDemanda } from "./mock/demanda-374";
 import { promptsDoCatalogo } from "./mock/catalogo";
 import "./styles.css";
 
 // Rotas por hash (funciona no GitHub Pages):
 // #/ = home, #/demanda/:id = detalhamento da demanda, #/auditorias = lista de auditorias,
-// #/prompts = lista de prompts, #/avaliacoes = lista de avaliações, #/prompt/:id = detalhamento do prompt.
+// #/prompts = lista de prompts, #/avaliacoes = lista de avaliações, #/avaliacao/:id = detalhamento da avaliação, #/prompt/:id = detalhamento do prompt.
 const hash = () => window.location.hash;
 
 function App() {
@@ -35,6 +37,9 @@ function App() {
     if (prompt && promptsDaDemanda.some((p) => p.id === prompt.id)) setSelecionado(prompt.id);
   }, [prompt]);
 
+  const idAvaliacao = rota.match(/^#\/avaliacao\/(\d+)/)?.[1];
+  const avaliacao = idAvaliacao ? avaliacoes.find((a) => a.id === Number(idAvaliacao)) : undefined;
+  if (avaliacao) return <AvaliacaoPage key={avaliacao.id} avaliacao={avaliacao} />;
   if (prompt) return <PromptPage prompt={prompt} />;
   if (/^#\/prompts\/?(\?|$)/.test(rota)) return <ListaPromptsPage />;
   if (/^#\/auditorias\/?$/.test(rota)) return <ListaAuditoriasPage />;

@@ -1,11 +1,8 @@
-import { linkDoPrompt } from "../lib/prompt";
-import type { Avaliacao } from "../mock/avaliacoes";
+import { dataCurta, linkDaAvaliacao, vrDe, type Avaliacao } from "../mock/avaliacoes";
 
 // Utilidade = documentos muito relevantes (VR) entre os que o Copilot trouxe.
-function utilidade(docs?: string[]) {
-  if (!docs) return "Sem resposta";
-  const vr = docs.filter((d) => d === "VR").length;
-  return `${vr} de ${docs.length} VR`;
+function utilidade(a: Avaliacao) {
+  return a.situacao === "concluida" ? `${vrDe(a.documentos)} de ${a.documentos.length} VR` : "Sem resposta";
 }
 
 // Barra da nota (1–5): a parte escura mostra a nota; sem nota, fica só o trilho.
@@ -23,44 +20,40 @@ export function CardAvaliacao({ a }: { a: Avaliacao }) {
     <>
       <div className="card-av-topo">
         <span>{a.situacao === "concluida" ? "Concluída" : "Agendada"}</span>
-        <span className="card-av-data">{a.data}</span>
+        <span className="card-av-data">{dataCurta(a.situacao === "concluida" ? a.dataHora : a.data)}</span>
       </div>
       <div className="card-av-corpo">
         <div className="card-av-prompt">
-          <span className="card-av-num">{a.prompt?.id ?? "—"}</span>
-          <span className="card-av-nome">{a.prompt?.nome ?? "Prompt a ser definido"}</span>
+          <span className="card-av-num">{a.prompt.id}</span>
+          <span className="card-av-nome">{a.prompt.nome}</span>
         </div>
         <dl className="card-av-medidas">
           <div>
             <dt>Utilidade</dt>
-            <dd><span className="card-av-chip">{utilidade(a.documentos)}</span></dd>
+            <dd><span className="card-av-chip">{utilidade(a)}</span></dd>
           </div>
           <div>
             <dt>Corretude</dt>
-            <dd><Barra nota={a.corretude} /></dd>
+            <dd><Barra nota={a.situacao === "concluida" ? a.corretude : undefined} /></dd>
           </div>
           <div>
             <dt>Restrições</dt>
-            <dd><Barra nota={a.restricoes} /></dd>
+            <dd><Barra nota={a.situacao === "concluida" ? a.restricoes : undefined} /></dd>
           </div>
         </dl>
         <div className="card-av-rodape">
           <div className="card-av-pessoa">
-            <span>{a.auditor ?? "<Nome do Auditor>"}</span>
-            <span>{a.unidade ?? "<Unidade>"}</span>
+            <span>{a.auditor}</span>
+            <span>{a.unidade}</span>
           </div>
           <div className="card-av-demanda">
             <span className="card-av-demanda-rotulo">Demanda</span>
-            <span className="card-av-demanda-num">{a.demandaId ?? "—"}</span>
+            <span className="card-av-demanda-num">{a.demandaId}</span>
           </div>
         </div>
       </div>
     </>
   );
-  // Abre o prompt avaliado; sem prompt definido, o card não é link.
-  return a.prompt ? (
-    <a className="card-av" href={linkDoPrompt(a.prompt.id)}>{conteudo}</a>
-  ) : (
-    <div className="card-av">{conteudo}</div>
-  );
+  // Abre o detalhamento da avaliação.
+  return <a className="card-av" href={linkDaAvaliacao(a.id)}>{conteudo}</a>;
 }

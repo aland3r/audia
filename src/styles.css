@@ -310,3 +310,53 @@ a.card-av:hover .card-av-corpo { background: #cfcfcf; }
 @media (max-width: 900px) {
   .avaliacoes-pagina { padding: 24px 16px 48px; }
 }
+
+/* Detalhamento da avaliação */
+.av-detalhe { gap: 24px; padding-bottom: 64px; }
+.av-voltar, .av-link, .av-secao-topo a { color: var(--titulo); font-size: 17px; text-underline-offset: 4px; }
+.av-titulo { margin-left: 0; }
+.av-meta { margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 16px 40px; }
+.av-meta > div { display: flex; flex-direction: column; gap: 6px; }
+.av-meta dd { margin: 0; font-size: 17px; line-height: 23px; color: var(--texto-forte); }
+.av-meta a { color: inherit; }
+.av-situacao { display: inline-block; padding: 2px 8px; border-radius: 4px; background: #424242; color: var(--branco); font-weight: 500; }
+.av-situacao.agendada { background: var(--cinza-num); color: var(--titulo); }
+.av-notas { margin: 0; display: flex; flex-direction: column; gap: 12px; }
+.av-nota { display: grid; grid-template-columns: minmax(0, 240px) 1fr; align-items: center; gap: 16px; font-size: 17px; }
+.av-nota dd { margin: 0; display: flex; align-items: center; gap: 12px; }
+.av-nota .card-av-barra { max-width: 320px; }
+.av-contagem { color: var(--titulo); }
+.av-docs { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.av-doc { display: flex; gap: 16px; align-items: flex-start; padding: 12px; background: var(--branco); }
+.av-doc-nota { flex: none; width: 40px; height: 32px; display: flex; align-items: center; justify-content: center; border-radius: 6px; background: var(--cinza-num); color: var(--titulo); font-weight: 700; }
+.av-doc-texto { min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.bloco .av-doc-texto p { font-size: 15px; line-height: 20px; }
+.av-doc-texto a { font-size: 14px; color: var(--titulo); overflow-wrap: anywhere; }
+.bloco .av-doc-obs { font-size: 14px; color: var(--titulo); }
+.av-contexto { margin: 0; display: flex; flex-direction: column; gap: 8px; font-size: 17px; }
+.av-contexto > div { display: flex; gap: 16px; flex-wrap: wrap; }
+.av-contexto dt { width: 260px; color: var(--titulo); }
+.av-contexto dd { margin: 0; color: var(--texto-forte); }
+.av-prompt-avaliado, .av-perguntas { display: flex; flex-direction: column; gap: 16px; margin-top: 16px; }
+.av-secao-topo { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+.av-nota-versao { margin: 0; color: var(--titulo); font-size: 15px; }
+.av-form { display: grid; grid-template-columns: minmax(0, 2fr) repeat(3, minmax(0, 1fr)); gap: 16px; }
+.av-form label, .av-pergunta-tipo { display: flex; flex-direction: column; gap: 6px; font-size: 15px; color: var(--titulo); }
+.av-form select, .av-form input, .av-pergunta-campos select, .av-pergunta-texto { height: 44px; padding: 0 10px; border: 1px solid var(--titulo); border-radius: 6px; background: var(--branco); font: inherit; font-size: 16px; color: var(--texto-forte); min-width: 0; width: 100%; }
+.av-lista-perguntas { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; }
+.av-pergunta { flex-direction: row !important; align-items: center; gap: 16px !important; padding: 16px 20px !important; }
+.av-pergunta-num { flex: none; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; border-radius: 6px; background: var(--cinza-num); font-weight: 500; }
+.av-pergunta-campos { flex: 1; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 240px); gap: 12px; align-items: end; }
+.av-pergunta-acoes { flex: none; display: flex; gap: 6px; }
+.av-pergunta-acoes button, .av-botao, .av-botao-texto { height: 36px; padding: 0 12px; border: 1px solid var(--titulo); border-radius: 6px; background: var(--branco); color: var(--titulo); font-size: 15px; }
+.av-pergunta-acoes button:disabled { opacity: 0.35; cursor: default; }
+.av-botao { align-self: flex-start; height: 44px; padding: 0 20px; background: var(--titulo); color: var(--branco); }
+@media (max-width: 900px) {
+  .av-form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .av-form label:first-child { grid-column: 1 / -1; }
+  .av-pergunta { flex-wrap: wrap; }
+  .av-pergunta-campos { grid-template-columns: minmax(0, 1fr); flex-basis: calc(100% - 48px); }
+  .av-pergunta-acoes { margin-left: 48px; }
+  .av-nota { grid-template-columns: 1fr; gap: 6px; }
+  .av-contexto dt { width: auto; }
+}

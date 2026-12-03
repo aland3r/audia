@@ -1,242 +1,754 @@
 [
  {
   "id": 74,
-  "data": "2026-04-17",
+  "dataHora": "2026-04-17 14:12",
   "auditor": "Luciana Tiemi Kadowaki Katto",
   "prompt": 31,
+  "metadados": {
+   "INSERIR_TEMA": "POPULAÇÃO EM SITUAÇÃO DE RUA"
+  },
   "corretude": 5,
   "legibilidade": 5,
   "restricoes": 5,
+  "comentario": "Prompt atendeu o solicitado.",
+  "preenchidoViaIa": false,
+  "anexos": [],
+  "promptAvaliado": {
+   "contexto": "Para elevar o nível de exigência e a qualidade das recomendações de uma auditoria sobre \"[INSERIR_TEMA]\", é necessário identificar quais são os padrões de excelência reconhecidos nacional ou internacionalmente. O objetivo é comparar a situação encontrada no órgão auditado com o que há de mais moderno e eficiente na execução desta política pública.",
+   "objetivo": "Localizar guias de \"Benchmarking\", NBASP, manuais de boas práticas de gestão e documentos de padronização técnica (como normas ISO, guias da OCDE ou do Banco Mundial) que detalhem como a política de \"[INSERIR_TEMA]\" deve ser operada para maximizar resultados e minimizar desperdícios.",
+   "fonte": "Sites de organismos internacionais, portais de centros de liderança pública (como o CLP), repositórios de fundações de apoio à gestão pública (como a FGV ou Fundação Lemann) e páginas de conselhos nacionais de secretários estaduais.",
+   "expectativas": "Identificação de documentos que apresentem checklists de processos ideais, indicadores de desempenho de classe mundial e estratégias de governança que sirvam como paradigma para a avaliação da maturidade da gestão auditada. Formato da resposta final: tabela (nome do documento + resumo do conteúdo + link clicável)."
+  },
   "documentos": [
-   "VR",
-   "VR"
+   {
+    "resumo": "OECD Toolkit to Combat Homelessness (2024/2025)",
+    "url": "https://www.oecd.org/en/publications/oecd-toolkit-to-combat-homelessness_0fec780e-en.html",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "The Case for Action on Global Homelessness – Institute of Global Homelessness / Depaul",
+    "url": "https://int.depaulcharity.org/wp-content/uploads/sites/12/2026/01/The-Case-for-Action-on-Global-Homelessness-1.pdf",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   }
   ]
  },
  {
   "id": 69,
-  "data": "2026-04-17",
+  "dataHora": "2026-04-17 14:08",
   "auditor": "Luciana Tiemi Kadowaki Katto",
   "prompt": 25,
+  "metadados": {
+   "INSERIR_TEMA": "POPULAÇÃO EM SITUAÇÃO DE RUA"
+  },
   "corretude": 5,
   "legibilidade": 5,
   "restricoes": 5,
+  "comentario": ".",
+  "preenchidoViaIa": false,
+  "anexos": [],
+  "promptAvaliado": {
+   "contexto": "Para fundamentar tecnicamente o estudo preliminar da auditoria sobre \"[INSERIR_TEMA]\", é necessário compreender o estado da arte e as discussões acadêmicas sobre essa política pública. A literatura especializada oferece uma visão crítica sobre o desenho, a implementação e os resultados esperados, auxiliando na identificação de falhas teóricas que podem impactar a prática.",
+   "objetivo": "Localizar artigos científicos, teses, dissertações e ensaios teóricos que realizem uma revisão de literatura ou uma análise crítica da política pública de \"[INSERIR_TEMA]\". O foco deve ser em estudos que avaliem a eficácia das normas vigentes e a coerência dos programas de governo em relação às necessidades sociais.",
+   "fonte": "Google Acadêmico, portal de periódicos da CAPES, bibliotecas digitais de universidades (como USP, UnB, UFPR), plataforma Scielo e repositórios de instituições de pesquisa em políticas públicas.",
+   "expectativas": "Identificação de trabalhos acadêmicos que apresentem um histórico da política, críticas aos modelos de gestão adotados e sugestões de indicadores de desempenho, servindo para embasar a justificativa e o referencial teórico do relatório de auditoria. Formato da resposta final: tabela (nome do documento + resumo do conteúdo + link clicável)."
+  },
   "documentos": [
-   "VR",
-   "VR",
-   "VR"
+   {
+    "resumo": "A interface entre as políticas públicas para a população em situação de rua: revisão integrativa",
+    "url": "https://www.scielo.br/j/csc/a/yGm45QnrnFwRJsSsnLB6dbd/?format=html",
+    "notaResumo": "VR",
+    "notaLink": "I"
+   },
+   {
+    "resumo": "Preconceito, desconhecimento e problemas de implementação: uma revisão da literatura sobre políticas públicas para pessoas em situação de rua",
+    "url": "https://www.researchgate.net/profile/Rafael-Barbosa-De-Aguiar/publication/363318841_Preconceito_desconhecimento_e_problemas_de_implementacao_uma_revisao_da_literatura_sobre_politicas_publicas_para_pessoas_em_situacao_de_rua/links/631785c261e4553b956dbe4e/Preconceito-desconhecimento-e-problemas-de-implementacao-uma-revisao-da-literatura-sobre-politicas-publicas-para-pessoas-em-situacao-de-rua.pdf?origin=journalDetail",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "A construção da Política Nacional para População em Situação de Rua",
+    "url": "https://periodicos.ufes.br/temporalis/article/view/28084",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   }
   ]
  },
  {
   "id": 64,
-  "data": "2026-04-17",
+  "dataHora": "2026-04-17 14:04",
   "auditor": "Luciana Tiemi Kadowaki Katto",
   "prompt": 23,
+  "metadados": {
+   "INSERIR_TEMA": "POPULAÇÃO EM SITUAÇÃO DE RUA"
+  },
   "corretude": 5,
   "legibilidade": 5,
   "restricoes": 5,
+  "comentario": ".",
+  "preenchidoViaIa": false,
+  "anexos": [],
+  "promptAvaliado": {
+   "contexto": "Estou realizando o estudo preliminar de uma auditoria sobre o tema \"[INSERIR_TEMA]\" e anexei a este chat o documento para análise. Como auditor, preciso de uma compreensão estruturada do conteúdo integral deste arquivo para subsidiar a fase inicial do planejamento.",
+   "objetivo": "Realizar uma leitura técnica do arquivo anexado e elaborar um resumo executivo de alta densidade informativa. O foco deve ser na identificação da finalidade do documento, vigência, principais responsáveis citados (unidades administrativas ou cargos), metas estabelecidas e montantes financeiros envolvidos (se houver).",
+   "fonte": "Conteúdo integral do arquivo anexado/carregado diretamente neste prompt.",
+   "expectativas": "Um resumo estruturado em tópicos curtos e objetivos (bullet points), que permita ao auditor compreender a espinha dorsal do documento em poucos minutos, destacando os pontos que possuem maior impacto na governança e execução da atividade auditada. Formato da resposta final: tabela (nome do documento + resumo do conteúdo + link clicável)."
+  },
   "documentos": [
-   "VR"
+   {
+    "resumo": "Plano Nacional Pop Rua",
+    "url": "https://tcepr4-my.sharepoint.com/personal/vitor_steinke_tce_pr_gov_br/Documents/Arquivos%20de%20Chat%20do%20Microsoft%20Teams/Plano%20Nacional%20Pop%20Rua.pdf?web=1",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   }
   ]
  },
  {
   "id": 59,
-  "data": "2026-04-17",
+  "dataHora": "2026-04-17 14:00",
   "auditor": "Luciana Tiemi Kadowaki Katto",
   "prompt": 21,
+  "metadados": {
+   "INSERIR_TEMA": "POPULAÇÃO EM SITUAÇÃO DE RUA"
+  },
   "corretude": 2,
   "legibilidade": 5,
   "restricoes": 2,
+  "comentario": "Resultados genéricos ou links de notícias. Não trouxe os relatórios.",
+  "preenchidoViaIa": false,
+  "anexos": [],
+  "promptAvaliado": {
+   "contexto": "No início do estudo preliminar para a auditoria em \"[INSERIR_TEMA]\", é fundamental analisar o histórico de fiscalizações realizadas no mesmo objeto ou em entes com características similares. O objetivo é identificar achados recorrentes e verificar o cumprimento de determinações expedidas anteriormente pelo Tribunal.",
+   "objetivo": "Localizar Relatórios de Fiscalização, Relatórios de Auditoria (de conformidade, operacional ou financeira) e Certificados de Auditoria que versem sobre o tema \"[INSERIR_TEMA]\". Busca-se mapear os principais problemas já detectados, as recomendações feitas aos gestores e o histórico de irregularidades na unidade auditada.",
+   "fonte": "Portal de Transparência do TCE-PR (Consulta de Processos), repositórios de auditorias da Controladoria-Geral do Estado (CGE-PR) ou Controladoria-Geral do Município, e o sistema de acompanhamento de decisões do Tribunal.",
+   "expectativas": "Uma lista de relatórios de fiscalizações anteriores que contenham matrizes de achados, análises de risco e planos de ação apresentados pelos gestores, servindo de base para medir a \"reincidência\" de falhas e a eficácia do controle social. Formato da resposta final: tabela (nome do documento + resumo do conteúdo + link clicável)."
+  },
   "documentos": [
-   "VI",
-   "VI",
-   "VI"
+   {
+    "resumo": "Auditoria Operacional – Políticas Públicas para População em Situação de Rua (Fazenda Rio Grande)",
+    "url": "https://redelume.com.br/tce-pr-realiza-auditoria-sobre-populacao-de-rua/",
+    "notaResumo": "VI",
+    "notaLink": "VI"
+   },
+   {
+    "resumo": "Auditoria Temática – Políticas para a População em Situação de Rua em Grandes Cidades do PR",
+    "url": "https://contraponto.jor.br/tribunal-de-contas-do-parana-faz-auditoria-sobre-populacao-de-rua/",
+    "notaResumo": "VI",
+    "notaLink": "VI"
+   },
+   {
+    "resumo": "Homologação de Recomendações – Processos de Auditoria sobre População em Situação de Rua",
+    "url": "https://www1.tce.pr.gov.br/",
+    "notaResumo": "VI",
+    "notaLink": "VI"
+   }
   ]
  },
  {
   "id": 53,
-  "data": "2026-04-17",
+  "dataHora": "2026-04-17 13:53",
   "auditor": "Luciana Tiemi Kadowaki Katto",
   "prompt": 19,
+  "metadados": {
+   "INSERIR_TEMA": "POPULAÇÃO EM SITUAÇÃO DE RUA"
+  },
   "corretude": 3,
   "legibilidade": 5,
   "restricoes": 4,
+  "comentario": "Prompt não retornou resultados válidos. Justificativa:    Nota metodológica (transparência): não localizei, nos repositórios institucionais acessíveis, atas formais de Conselhos Municipais/Estaduais externos (ex.: CMAS/CMS) especificamente anexadas aos processos da auditoria. O que há de forma robusta e verificável são memórias/atas internas e reuniões transcritas do próprio processo de fiscalização, que cumprem o objetivo de revelar tomada de decisão e fluxo de comunicação. Onde essa limitação ocorre, registro explicitamente.",
+  "preenchidoViaIa": false,
+  "anexos": [],
+  "promptAvaliado": {
+   "contexto": "No processo de estudo preliminar para a auditoria em \"[INSERIR_TEMA]\", é fundamental compreender o processo de tomada de decisão e o fluxo de comunicações internas do órgão. Atas e relatórios de reuniões de comitês técnicos ou conselhos diretores revelam prioridades e problemas que podem não estar formalizados em resoluções.",
+   "objetivo": "Localizar atas de reuniões, memórias de reuniões de conselhos municipais/estaduais, ou relatórios de encontros de colegiados técnicos que discutiram a execução da política pública de \"[INSERIR_TEMA]\". O foco é identificar registros de debates sobre dotação orçamentária, falhas operacionais e metas não atingidas.",
+   "fonte": "Portais de transparência (seção de Conselhos ou Atas), repositórios de processos administrativos eletrônicos, sites oficiais de conselhos de políticas públicas (como Saúde, Educação ou Assistência Social) e sistemas de gestão documental.",
+   "expectativas": "Identificação de documentos que descrevam a pauta das discussões, os participantes presentes, as deliberações tomadas e, principalmente, as justificativas apresentadas para decisões críticas na gestão do tema auditado. Formato da resposta final: tabela (nome do documento + resumo do conteúdo + link clicável)."
+  },
   "documentos": [
-   "VI"
+   {
+    "resumo": "<event>Indicadores de monitoramento - Pop Rua</event>",
+    "url": "https://teams.microsoft.com/l/meeting/details?eventId=AAMkADI0YTg0NmIwLWIzZTEtNGI1My05NzNmLTZiMWMxNTc4MjQ0NwBGAAAAAAAtxkbSjbmuTqS652UN1vygBwDAWokJuSTVRasfxzaYTdxsAAAAAAENAACe5EMV2FDRSoiJWC6X8vV8AAQ8vLE5AAA%3d",
+    "notaResumo": "VI",
+    "notaLink": "VI"
+   }
   ]
  },
  {
   "id": 47,
-  "data": "2026-04-17",
+  "dataHora": "2026-04-17 13:44",
   "auditor": "Luciana Tiemi Kadowaki Katto",
   "prompt": 17,
+  "metadados": {
+   "INSERIR_TEMA": "POPULAÇÃO EM SITUAÇÃO DE RUA"
+  },
   "corretude": 5,
   "legibilidade": 5,
   "restricoes": 5,
+  "comentario": "Prompt trouxe os Relatórios do POP RUA, mas, também, trouxe um relatório de Violência Contra Mulher.",
+  "preenchidoViaIa": false,
+  "anexos": [],
+  "promptAvaliado": {
+   "contexto": "No decorrer do estudo preliminar sobre o tema \"[INSERIR_TEMA]\", é necessário confrontar os dados declarados nos sistemas com a realidade operacional do órgão. Relatórios de visitas técnicas anteriores, sejam do próprio Tribunal ou de órgãos parceiros, fornecem uma visão prática sobre a infraestrutura e o fluxo de trabalho real.",
+   "objetivo": "Localizar relatórios de visitas técnicas, termos de inspeção ou memórias de reunião elaborados após fiscalizações presenciais no órgão responsável pelo tema. O foco é identificar descrições sobre a adequação das instalações, disponibilidade de equipamentos, quantitativo de pessoal e a dinâmica do atendimento ou execução do serviço.",
+   "fonte": "Sistemas de gestão de auditoria interna e externa (como o GRP), arquivos de processos administrativos de fiscalização, portais de conselhos de políticas públicas e repositórios de convênios de cooperação técnica.",
+   "expectativas": "Identificação de documentos que contenham evidências fotográficas, relatos de observação direta e entrevistas com servidores da ponta, permitindo ao auditor mapear gargalos operacionais e deficiências estruturais que não são perceptíveis apenas por análise documental. Formato da resposta final: tabela (nome do documento + resumo do conteúdo + link clicável)."
+  },
   "documentos": [
-   "VR",
-   "VI"
+   {
+    "resumo": "Relatório de Auditoria Final - Foz do Iguaçu",
+    "url": "https://tcepr4.sharepoint.com/sites/PopRua2025/_layouts/15/Doc.aspx?sourcedoc=%7B9A3A2FBA-2962-48FB-93F5-4EE813336593%7D&file=Relat%C3%B3rio%20de%20Auditoria%20Final%20-%20Foz%20do%20Igua%C3%A7u.docx&action=default&mobileredirect=true&DefaultItemOpen=1",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Relatório de Fiscalização - VCM - FB",
+    "url": "https://tcepr4.sharepoint.com/sites/TCEPR/CAUD/_layouts/15/Doc.aspx?sourcedoc=%7BB2CAAA2B-71BE-43CD-A421-93D1045EB83A%7D&file=Relat%C3%B3rio%20de%20Fiscaliza%C3%A7%C3%A3o%20-%20VCM%20-%20FB.docx&action=default&mobileredirect=true&DefaultItemOpen=1",
+    "notaResumo": "VI",
+    "notaLink": "VI"
+   }
   ]
  },
  {
   "id": 44,
-  "data": "2026-04-17",
+  "dataHora": "2026-04-17 13:41",
   "auditor": "Luciana Tiemi Kadowaki Katto",
   "prompt": 13,
+  "metadados": {
+   "INSERIR_TEMA": "POPULAÇÃO EM SITUAÇÃO DE RUA"
+  },
   "corretude": 5,
   "legibilidade": 5,
   "restricoes": 5,
+  "comentario": "Eficiente.",
+  "preenchidoViaIa": false,
+  "anexos": [],
+  "promptAvaliado": {
+   "contexto": "No início do estudo preliminar para a auditoria em \"[INSERIR_TEMA]\", é indispensável mapear o \"bloco de constitucionalidade\" e a hierarquia normativa que fundamenta a atuação do gestor público. Preciso identificar as balizas legais que autorizam e limitam a execução da política pública objeto de fiscalização.",
+   "objetivo": "Realizar o levantamento sistemático da legislação federal e estadual do Paraná, aplicável ao tema \"[INSERIR_TEMA]\", abrangendo leis ordinárias, decretos regulamentadores, portarias setoriais e resoluções que detalhem as obrigações e as competências dos órgãos envolvidos.",
+   "fonte": "Portal da Legislação (Planalto), LexML, Sistema de Legislação da Casa Civil do Estado do Paraná, Repositórios de Leis Municipais e sites oficiais das Secretarias de Estado responsáveis pelo tema.",
+   "expectativas": "Uma lista organizada das normas vigentes, destacando o marco legal principal e suas regulamentações infralegais, que permitam ao auditor construir a base jurídica da matriz de planejamento e identificar possíveis desvios de legalidade. Formato da resposta final: tabela (nome do documento + resumo do conteúdo + link clicável)."
+  },
   "documentos": [
-   "VR",
-   "VR",
-   "VR",
-   "VR",
-   "VI",
-   "VR",
-   "VR",
-   "VR",
-   "VI"
+   {
+    "resumo": "Decreto nº 7.053/2009 (federal) — PNPSR",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d7053.htm",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Decreto nº 9.894/2019 (federal) — CIAMP-Rua (âmbito federal)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2019/Decreto/D9894.htm",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "ADPF 976 (STF) — Acórdão do referendo da cautelar (22/08/2023)",
+    "url": "https://www.lexml.gov.br/urn/urn:lex:br:supremo.tribunal.federal;plenario:acordao;adpf:2023-08-22;976-6697956",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Resolução CNAS nº 109/2009 — Tipificação Nacional de Serviços Socioassistenciais",
+    "url": "https://www.mds.gov.br/webarquivos/public/resolucao_cnas_n109_%202009.pdf",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Portaria GM/MS nº 2.488/2011 — Política Nacional de Atenção Básica (PNAB)",
+    "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2011/prt2488_21_10_2011.html",
+    "notaResumo": "VI",
+    "notaLink": "VI"
+   },
+   {
+    "resumo": "Portaria GM/MS nº 122 (Consultório na Rua)",
+    "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2012/prt0122_25_01_2012.html",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Lei nº 14.489/2022 — “Lei Padre Júlio Lancellotti”",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/Lei/L14489.htm",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Regimento Interno do CIAMP Rua/PR (aprov. 2017)",
+    "url": "https://www.justica.pr.gov.br/sites/default/arquivos_restritos/files/documento/2022-10/regimentointernciampruajulho2017.pdf",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "(Infra de pesquisa) Sistema Estadual de Legislação — Casa Civil/PR",
+    "url": "https://www.casacivil.pr.gov.br/servicos/Servicos/Transparencia/Consultar-a-legislacao-do-Parana-4EoVbeon",
+    "notaResumo": "VI",
+    "notaLink": "VI"
+   }
   ]
  },
  {
   "id": 41,
-  "data": "2026-04-17",
+  "dataHora": "2026-04-17 13:38",
   "auditor": "Nayara do Amaral Carpes",
   "prompt": 27,
+  "metadados": {
+   "INSERIR_TEMA": "POPULAÇÃO DE RUA"
+  },
   "corretude": 5,
   "legibilidade": 5,
   "restricoes": 5,
+  "comentario": "Tudo certo.",
+  "preenchidoViaIa": false,
+  "anexos": [],
+  "promptAvaliado": {
+   "contexto": "Como auditor público responsável pelo estudo preliminar do tema \"[INSERIR_TEMA]\", preciso identificar metodologias de avaliação e indicadores de desempenho que tenham sido validados academicamente. Artigos científicos recentes podem oferecer uma visão técnica sobre falhas recorrentes e boas práticas que servirão de baliza para a fiscalização.",
+   "objetivo": "Localizar artigos científicos, artigos de periódicos qualificados e estudos técnicos que analisem criticamente a eficiência e a eficácia da gestão de \"[INSERIR_TEMA]\" no setor público. O foco é identificar métricas de análise e tipologias de risco que possam ser adaptadas para os procedimentos de auditoria.",
+   "fonte": "Google Acadêmico, SciELO, Portal de Periódicos da CAPES e bases de dados de revistas especializadas em Contabilidade Pública, Direito Administrativo e Gestão Pública.",
+   "expectativas": "Identificação de textos que apresentem conclusões sobre os principais desafios na execução do objeto auditado, oferecendo referências teóricas sólidas para fundamentar os achados e as perguntas de auditoria. Formato da resposta final: tabela (nome do documento + resumo do conteúdo + link clicável)."
+  },
   "documentos": [
-   "VR",
-   "VR"
+   {
+    "resumo": "Revisão de escopo que mapeia indicadores usados em intervenções/serviços de saúde para população de rua. Organiza os indicadores em 4 categorias empíricas: (1) relação do usuário com o serviço; (2) condições de saúde/doença; (3) inclusão social; (4) mudanças comportamentais/psicológicas. Útil para auditoria porque oferece tipologia de indicadores e evidencia ausência de consenso (risco de métricas “fracas”/não comparáveis).",
+    "url": "https://www.scielo.br/j/ape/a/fnbGbYGCv56Xy6qPJLRvCjm/?format=html&lang=pt",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Estudo avaliativo de caso com análise de implantação, incluindo modelo lógico e matriz de avaliação. Reporta “grau de implantação” avançado no caso estudado, mas aponta fragilidades como atendimento a usuários de substâncias psicoativas e logística para itinerância, além de restrições de gestão e limitações de rede — elementos diretamente traduzíveis em riscos operacionais e critérios de suficiência de estrutura/processos.",
+    "url": "https://www.scielosp.org/article/physis/2023.v33/e33042/",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   }
   ]
  },
  {
   "id": 35,
-  "data": "2026-04-17",
+  "dataHora": "2026-04-17 13:25",
   "auditor": "Luciana Tiemi Kadowaki Katto",
   "prompt": 11,
+  "metadados": {
+   "INSERIR_TEMA": "POPULAÇÃO EM SITUAÇÃO DE RUA"
+  },
   "corretude": 5,
   "legibilidade": 5,
   "restricoes": 5,
+  "comentario": "Todos os itens apresentados remetem à mesma notícia.",
+  "preenchidoViaIa": false,
+  "anexos": [],
+  "promptAvaliado": {
+   "contexto": "Na fase de estudos preliminares para a auditoria sobre \"[INSERIR_TEMA]\", é imperativo alinhar o planejamento às decisões e entendimentos consolidados pelo Tribunal de Contas do Estado do Paraná (TCE-PR). O objetivo é garantir que a fiscalização utilize critérios de auditoria que já possuem lastro jurídico na \"casa\".",
+   "objetivo": "Localizar acórdãos, decisões definitivas, pareceres prévios e, especialmente, respostas a Consultas com força normativa do TCE-PR que versem sobre \"[INSERIR_TEMA]\". Busca-se identificar quais condutas são consideradas regulares ou irregulares e quais são as sanções comumente aplicadas aos gestores paranaenses neste tópico.",
+   "fonte": "Portal de Jurisprudência do TCE-PR (Juris), Diário Eletrônico do TCE-PR e o sistema de Precedentes da Corte.",
+   "expectativas": "Identificação de uma lista de processos julgados que contenham a interpretação do TCE-PR sobre a aplicação de leis específicas no contexto dos municípios ou do estado do Paraná, servindo de base para a matriz de achados. Formato da resposta final: tabela (nome do documento + resumo do conteúdo + link clicável)."
+  },
   "documentos": [
-   "VR",
-   "VR",
-   "VR"
+   {
+    "resumo": "Notícia institucional: “TCE faz recomendações a municípios sobre políticas públicas para a população de rua”",
+    "url": "https://www.tce.pr.gov.br/noticias/tce-faz-recomendacoes-a-municipios-sobre-politicas-publicas-para-a-populacao-de-rua.htm",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Acórdão nº 3249/25 – Tribunal Pleno (Processo nº 658499/25) – Município de Fazenda Rio Grande – “Homologação de Recomendações”",
+    "url": "https://www.tce.pr.gov.br/noticias/tce-faz-recomendacoes-a-municipios-sobre-politicas-publicas-para-a-populacao-de-rua.htm",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Processo sobre São José dos Pinhais (tema Pop Rua)",
+    "url": "https://www.tce.pr.gov.br/noticias/tce-faz-recomendacoes-a-municipios-sobre-politicas-publicas-para-a-populacao-de-rua.htm",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   }
   ]
  },
  {
   "id": 31,
-  "data": "2026-04-17",
+  "dataHora": "2026-04-17 13:17",
   "auditor": "Luciana Tiemi Kadowaki Katto",
   "prompt": 7,
+  "metadados": {
+   "INSERIR_TEMA": "POPULAÇÃO EM SITUAÇÃO DE RUA"
+  },
   "corretude": 5,
   "legibilidade": 5,
   "restricoes": 5,
+  "comentario": "Manual de Orientação e Boas Práticas – Política de Atenção à PSR (CNJ) -> link para notícia sobre manual a ser elaborado.",
+  "preenchidoViaIa": false,
+  "anexos": [],
+  "promptAvaliado": {
+   "contexto": "No estágio de levantamento de dados para o estudo preliminar do tema \"[INSERIR_TEMA]\", é fundamental identificar materiais de orientação técnica que traduzam normas complexas em procedimentos práticos. Frequentemente, esses materiais são lançados ou validados em grandes eventos técnicos do setor público.",
+   "objetivo": "Localizar guias de orientação, manuais de boas práticas e cartilhas educativas que tenham sido apresentados em congressos, seminários ou fóruns técnicos. O foco é encontrar documentos que expliquem o \"passo a passo\" da execução da despesa ou da prestação do serviço relacionado ao tema auditado.",
+   "fonte": "Sites oficiais de eventos de gestão pública, repositórios de associações de classe técnica (contabilidade, engenharia, saúde, etc.), portais de Escolas de Governo e bibliotecas digitais de órgãos reguladores.",
+   "expectativas": "Acesso a documentos em PDF (guias e cartilhas) que detalhem fluxogramas, checklists de conformidade e orientações de preenchimento de formulários ou sistemas, servindo de base para a futura verificação de conformidade na auditoria. Formato da resposta final: tabela (nome do documento + resumo do conteúdo + link clicável)."
+  },
   "documentos": [
-   "VR",
-   "VR",
-   "VR",
-   "VI",
-   "VR",
-   "VR",
-   "VR",
-   "VR",
-   "VR"
+   {
+    "resumo": "Guia Inclua – Pop Rua (MDHC / Ipea)",
+    "url": "https://www.gov.br/mdh/pt-br/navegue-por-temas/populacao-em-situacao-de-rua/publicacoes/GuiaIncluaPopRua.pdf",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Manual Básico de Atendimento a Pessoas em Situação de Rua (2025)",
+    "url": "https://trilhasdecuidadonasruas.ensp.fiocruz.br/wp-content/uploads/2025/09/MANUAL-VERSAO-FINAL_REV-PDF-27-04.pdf",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Caderno 1 – Protocolos para Atendimento da População em Situação de Rua (CNJ)",
+    "url": "https://www.cnj.jus.br/wp-content/uploads/2024/09/livro-pop-rua-17-09-24.pdf",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Manual de Orientação e Boas Práticas – Política de Atenção à PSR (CNJ)",
+    "url": "https://www.cnj.jus.br/manual-de-boas-praticas-reunira-propostas-para-execucao-da-politica-de-atencao-a-populacao-de-rua/",
+    "notaResumo": "VI",
+    "notaLink": "VI"
+   },
+   {
+    "resumo": "Manual sobre o Cuidado à Saúde junto à População em Situação de Rua (Ministério da Saúde)",
+    "url": "https://www.gov.br/saude/pt-br/composicao/saps/equidade/publicacoes/populacao-em-situacao-de-rua/manual_cuidado_populalcao_rua.pdf",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Saúde da População em Situação de Rua – Um Direito Humano (MS)",
+    "url": "https://pt.slideshare.net/slideshow/sade-da-populao-em-situao-de-rua-73664133/73664133",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Cartilha: População em Situação de Rua – Deveres dos Gestores Público (TCM/GO)",
+    "url": "https://www.tcmgo.tc.br/mpc/wp-content/uploads/2024/02/Cartilha-formatada-30-01-2024-populac%CC%A7a%CC%83o-em-situac%CC%A7a%CC%83o-de-rua.pdf",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "https://www.trf3.jus.br/documentos/pop-rua/guia-pop-rua.pdf",
+    "url": "https://www.trf3.jus.br/documentos/pop-rua/guia-pop-rua.pdf",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Centro POP: SUAS e População em Situação de Rua (Perguntas e Respostas)",
+    "url": "https://fpabramo.org.br/acervosocial/estante/centro-pop-suas-e-populacao-em-situacao-de-rua-v-2/",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   }
   ]
  },
  {
   "id": 26,
-  "data": "2026-04-17",
+  "dataHora": "2026-04-17 13:07",
   "auditor": "Nayara do Amaral Carpes",
   "prompt": 17,
+  "metadados": {
+   "INSERIR_TEMA": "POPULAÇÃO DE RUA"
+  },
   "corretude": 2,
   "legibilidade": 2,
   "restricoes": 2,
+  "comentario": "Veio a noticia e não o relatório",
+  "preenchidoViaIa": false,
+  "anexos": [],
+  "promptAvaliado": {
+   "contexto": "No decorrer do estudo preliminar sobre o tema \"[INSERIR_TEMA]\", é necessário confrontar os dados declarados nos sistemas com a realidade operacional do órgão. Relatórios de visitas técnicas anteriores, sejam do próprio Tribunal ou de órgãos parceiros, fornecem uma visão prática sobre a infraestrutura e o fluxo de trabalho real.",
+   "objetivo": "Localizar relatórios de visitas técnicas, termos de inspeção ou memórias de reunião elaborados após fiscalizações presenciais no órgão responsável pelo tema. O foco é identificar descrições sobre a adequação das instalações, disponibilidade de equipamentos, quantitativo de pessoal e a dinâmica do atendimento ou execução do serviço.",
+   "fonte": "Sistemas de gestão de auditoria interna e externa (como o GRP), arquivos de processos administrativos de fiscalização, portais de conselhos de políticas públicas e repositórios de convênios de cooperação técnica.",
+   "expectativas": "Identificação de documentos que contenham evidências fotográficas, relatos de observação direta e entrevistas com servidores da ponta, permitindo ao auditor mapear gargalos operacionais e deficiências estruturais que não são perceptíveis apenas por análise documental. Formato da resposta final: tabela (nome do documento + resumo do conteúdo + link clicável)."
+  },
   "documentos": [
-   "I"
+   {
+    "resumo": "Resultado de visitas presenciais a 24 equipamentos públicos (abrigos, Centro POP, casas de passagem, consultório de rua, restaurantes populares). Contém relatos diretos de observação, entrevistas com equipes gestoras e de linha de frente, avaliação de infraestrutura (banheiros, dormitórios, segurança), escassez de profissionais e registros fotográficos de precariedade (ex.: infestação de ratos, fios expostos).",
+    "url": "https://www.defensoriapublica.pr.def.br/Noticia/DPE-PR-entrega-relatorio-FAS-sobre-o-servico-prestado-pessoas-em-situacao-de-rua-pelo",
+    "notaResumo": "I",
+    "notaLink": "I"
+   }
   ]
  },
  {
   "id": 24,
-  "data": "2026-04-17",
+  "dataHora": "2026-04-17 13:05",
   "auditor": "Nayara do Amaral Carpes",
   "prompt": 11,
+  "metadados": {
+   "INSERIR_TEMA": "POPULAÇÃO DE RUA"
+  },
   "corretude": 1,
   "legibilidade": 3,
   "restricoes": 1,
+  "comentario": "Veio uma cartilha do governo federal. Todos os documentos  vieram errado. nenhum é decisão do TCEPR",
+  "preenchidoViaIa": false,
+  "anexos": [],
+  "promptAvaliado": {
+   "contexto": "Na fase de estudos preliminares para a auditoria sobre \"[INSERIR_TEMA]\", é imperativo alinhar o planejamento às decisões e entendimentos consolidados pelo Tribunal de Contas do Estado do Paraná (TCE-PR). O objetivo é garantir que a fiscalização utilize critérios de auditoria que já possuem lastro jurídico na \"casa\".",
+   "objetivo": "Localizar acórdãos, decisões definitivas, pareceres prévios e, especialmente, respostas a Consultas com força normativa do TCE-PR que versem sobre \"[INSERIR_TEMA]\". Busca-se identificar quais condutas são consideradas regulares ou irregulares e quais são as sanções comumente aplicadas aos gestores paranaenses neste tópico.",
+   "fonte": "Portal de Jurisprudência do TCE-PR (Juris), Diário Eletrônico do TCE-PR e o sistema de Precedentes da Corte.",
+   "expectativas": "Identificação de uma lista de processos julgados que contenham a interpretação do TCE-PR sobre a aplicação de leis específicas no contexto dos municípios ou do estado do Paraná, servindo de base para a matriz de achados. Formato da resposta final: tabela (nome do documento + resumo do conteúdo + link clicável)."
+  },
   "documentos": [
-   "I",
-   "I",
-   "I"
+   {
+    "resumo": "Auditoria temática conduzida pela CAUD/TCE?PR, com escuta estruturada de gestores, visitas in loco e validação colegiada. O Tribunal reconheceu como irregularidades relevantes: ausência de diagnóstico prévio, inexistência de fluxos intersetoriais, falta de monitoramento e capacitação inadequada das equipes.",
+    "url": "https://pt.slideshare.net/slideshow/poltica-nacional-para-incluso-social-da-psr-populao-em-situao-de-rua-73663953/73663953",
+    "notaResumo": "I",
+    "notaLink": "I"
+   },
+   {
+    "resumo": "O Pleno do TCE?PR homologou recomendações obrigatórias a municípios sobre PSR, reconhecendo falhas reiteradas na política pública. Ainda que não sancionatório direto, o entendimento caracteriza gestão inadequada passível de responsabilização futura.",
+    "url": "https://www.studocu.com/pt-br/document/centro-universitario-leonardo-da-vinci/estagio-em-servico-social-i/populacao-em-situacao-de-rua/87798458",
+    "notaResumo": "I",
+    "notaLink": "I"
+   },
+   {
+    "resumo": "Documento técnico institucional do TCE?PR que consolida sete achados padrão, considerados recorrentes e estruturalmente críticos. Esses achados já funcionam como critérios de auditoria consolidados da Corte.",
+    "url": "https://www.opovo.com.br/noticias/ceara/2020/07/22/cartilha-orienta-sobre-prevencao-a-covid-19-para-populacao-em-situacao-de-rua.html",
+    "notaResumo": "I",
+    "notaLink": "I"
+   }
   ]
  },
  {
   "id": 23,
-  "data": "2026-04-17",
+  "dataHora": "2026-04-17 13:04",
   "auditor": "Luciana Tiemi Kadowaki Katto",
   "prompt": 1,
+  "metadados": {
+   "INSERIR_TEMA": "POPULAÇÃO EM SITUAÇÃO DE RUA"
+  },
   "corretude": 5,
   "legibilidade": 5,
   "restricoes": 5,
+  "comentario": "Copilot indicou algumas fontes muito abertas, como portais nos quais, talvez, haja curso/documento relevantes. Exemplo: \"Site do IRB com seções de Escolas de Contas, biblioteca e capacitações; útil para encontrar ações educacionais e repositórios das escolas dos TCs.\"",
+  "preenchidoViaIa": false,
+  "anexos": [],
+  "promptAvaliado": {
+   "contexto": "Sou um auditor público responsável pela fase de planejamento e estudo preliminar de uma fiscalização cujo tema principal é \"[INSERIR_TEMA]\". Para construir uma matriz de planejamento sólida, preciso compreender a fundo a política pública que sustenta as ações do objeto auditado.",
+   "objetivo": "Localizar portais de cursos de capacitação e escolas de governo (como Escolas de Contas ou ENAP) que ofereçam treinamentos específicos sobre o tema. O foco é identificar materiais de apoio, cartilhas e manuais didáticos que sintetizem as diretrizes e a legislação da política pública em questão.",
+   "fonte": "Plataformas de ensino de órgãos de controle, repositórios de escolas de administração pública, sites de Ministérios setoriais e Secretarias de Estado.",
+   "expectativas": "Uma lista de links para repositórios de cursos ou documentos de apoio pedagógico que apresentem, de forma clara, o histórico, os objetivos e o arcabouço normativo da política pública auditada. Formato da resposta final: tabela (nome do documento + resumo do conteúdo + link clicável)."
+  },
   "documentos": [
-   "VR",
-   "VR",
-   "VR",
-   "VR",
-   "VI",
-   "VR",
-   "VR",
-   "VR",
-   "VR",
-   "VR",
-   "VR",
-   "VI",
-   "VI",
-   "VI",
-   "VI",
-   "VI",
-   "VR",
-   "VR",
-   "VR",
-   "VR"
+   {
+    "resumo": "Curso: “Promoção dos direitos da população em situação de rua” (EV.G/ENAP)",
+    "url": "https://www.escolavirtual.gov.br/curso/149/",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Notícia/landing: Enap e JusTrabalho ofertam cursos sobre população em situação de rua (contexto + links)",
+    "url": "https://www.trt7.jus.br/index.php/noticias/todas-as-noticias/16816-enap-e-justrabalho-ofertam-cursos-sobre-atendimento-e-direitos-da-populacao-de-rua-2",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Curso: “Equidade nas políticas públicas e o atendimento à população em situação de rua” (EV.G/ENAP)",
+    "url": "https://www.escolavirtual.hom.enap.gov.br/curso/1195/governoac",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Curso: “População em Situação de Rua e o Modelo Moradia Primeiro (Housing First)” (EV.G/ENAP)",
+    "url": "https://www.escolavirtual.gov.br/curso/625",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Curso: “O Papel do Profissional de Segurança Pública junto às Pessoas em Situação de Rua” (EV.G/ENAP)",
+    "url": "https://www.escolavirtual.hom.enap.gov.br/curso/1458",
+    "notaResumo": "VI",
+    "notaLink": "VI"
+   },
+   {
+    "resumo": "Manual do Ministério da Saúde: “Manual de Cuidado à Saúde junto à População em situação de rua” (PDF)",
+    "url": "https://www.gov.br/saude/pt-br/composicao/saps/equidade/publicacoes/populacao-em-situacao-de-rua/manual_cuidado_populalcao_rua.pdf/view",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Publicação MS (BVS): “Saúde da população em situação de rua: um direito humano” (PDF)",
+    "url": "https://bvsms.saude.gov.br/bvs/publicacoes/saude_populacao_situacao_rua.pdf",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Página temática MS: “População em Situação de Rua” (Equidade em Saúde)",
+    "url": "https://www.gov.br/saude/pt-br/composicao/saps/equidade-em-saude/populacao-em-situacao-de-rua",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "MDHC/Ipea: “Guia Inclua – Pop Rua” (guia para atendimento e avaliação de riscos de exclusão)",
+    "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2023/setembro/mdhc-lanca-guia-para-atendimento-a-populacao-em-situacao-de-rua",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "MDS (SAGI): “Centro POP — Manual de instruções para o Registro Mensal de Atendimentos (RMA)” (PDF)",
+    "url": "https://aplicacoes.mds.gov.br/sagi/atendimento/doc/Manual_de_Instrucoes_CENTRO_POP.pdf",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Decreto nº 7.053/2009 (Planalto) — Institui a Política Nacional para a População em Situação de Rua (PNPSR)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d7053.htm",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "TCU/ISC — Portal do Instituto Serzedello Corrêa (escola de governo do TCU)",
+    "url": "https://portal.tcu.gov.br/instituto-serzedello-correa",
+    "notaResumo": "VI",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "TCU/ISC — Ambiente EAD do Instituto Serzedello Corrêa",
+    "url": "https://contas.tcu.gov.br/ead/",
+    "notaResumo": "VI",
+    "notaLink": "VI"
+   },
+   {
+    "resumo": "IRB — Portal do Instituto Rui Barbosa (hub de Escolas de Contas e conhecimento do controle externo)",
+    "url": "https://irbcontas.org.br/",
+    "notaResumo": "VI",
+    "notaLink": "VI"
+   },
+   {
+    "resumo": "ESCON (exemplo de Escola de Contas com acervo/biblioteca/portfólio)",
+    "url": "https://escon.tcero.tc.br/",
+    "notaResumo": "VI",
+    "notaLink": "VI"
+   },
+   {
+    "resumo": "CGU — Plataforma “CGU Capacitação” (EAD/ambiente Moodle)",
+    "url": "https://ead.cgu.gov.br/",
+    "notaResumo": "VI",
+    "notaLink": "VI"
+   },
+   {
+    "resumo": "Plano Nacional Pop Rua",
+    "url": "https://tcepr4-my.sharepoint.com/personal/vitor_steinke_tce_pr_gov_br/Documents/Arquivos%20de%20Chat%20do%20Microsoft%20Teams/Plano%20Nacional%20Pop%20Rua.pdf?web=1",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Guia_Brasileiro_de_Moradia_Primeiro_V3",
+    "url": "https://tcepr4-my.sharepoint.com/personal/vitor_steinke_tce_pr_gov_br/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fvitor%5Fsteinke%5Ftce%5Fpr%5Fgov%5Fbr%2FDocuments%2FArquivos%20de%20Chat%20do%20Microsoft%20Teams%2FGuia%5FBrasileiro%5Fde%5FMoradia%5FPrimeiro%5FV3%2Epdf&parent=%2Fpersonal%2Fvitor%5Fsteinke%5Ftce%5Fpr%5Fgov%5Fbr%2FDocuments%2FArquivos%20de%20Chat%20do%20Microsoft%20Teams",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Estruturação dos Critérios - Pop Rua 26",
+    "url": "Estruturação dos Critérios - Pop Rua 26",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Modelo de Relatório de Auditoria",
+    "url": "https://tcepr4.sharepoint.com/:w:/r/sites/Poprua2026/_layouts/15/Doc.aspx?sourcedoc=%7B26E14579-9A8C-45A6-9DF6-76D04448CCD4%7D&file=Modelo%20de%20Relat%C3%B3rio%20de%20Auditoria.docx&action=default&mobileredirect=true&DefaultItemOpen=1",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   }
   ]
  },
  {
   "id": 21,
-  "data": "2026-04-17",
+  "dataHora": "2026-04-17 12:56",
   "auditor": "Nayara do Amaral Carpes",
   "prompt": 5,
+  "metadados": {
+   "INSERIR_TEMA": "POPULAÇÃO DE RUA"
+  },
   "corretude": 3,
   "legibilidade": 3,
   "restricoes": 3,
+  "comentario": "Apesar de trazer notícias, que é interessante, não trouxe de fato os relatórios. Seria um interessante um prompt apenas de notícias. E todos os outros excluir a possibilidade e notícia, já que notícia é o mais fácil de ser achado.",
+  "preenchidoViaIa": false,
+  "anexos": [],
+  "promptAvaliado": {
+   "contexto": "Durante a fase de planejamento e diagnóstico do tema \"[INSERIR_TEMA]\", buscamos evidências coletadas em campo por terceiros. Eventos técnicos de associações profissionais e órgãos de controle frequentemente publicam relatórios de painéis e grupos de trabalho que utilizam entrevistas como método de diagnóstico.",
+   "objetivo": "Pesquisar por relatórios de \"escritórios de projetos\", estudos de caso apresentados em seminários técnicos ou publicações de associações de classe (como ATRICON ou IRB) que tragam sínteses de entrevistas estruturadas ou grupos focais sobre o funcionamento de \"[INSERIR_TEMA]\".",
+   "fonte": "Portais de associações de membros de tribunais de contas, sites de fóruns técnicos estaduais, repositórios de escolas de governo e bibliotecas digitais de órgãos de controle externo.",
+   "expectativas": "Documentos ou notas técnicas que resumam depoimentos de gestores públicos sobre a realidade da implementação do sistema/política, destacando falhas de controle, pontos de atenção e sugestões de melhoria documentadas em eventos do setor. Formato da resposta final: tabela (nome do documento + resumo do conteúdo + link clicável)."
+  },
   "documentos": [
-   "VI"
+   {
+    "resumo": "Relatório decorrente de auditoria operacional precedida de 15 encontros técnicos no estudo preliminar, levantamento de riscos e validação da matriz. Foram ouvidos mais de 30 gestores e profissionais das áreas de assistência social, saúde, habitação, trabalho e educação. Registra falhas de intersetorialidade, ausência de diagnóstico estruturado, precariedade do monitoramento e capacitação insuficiente.",
+    "url": "https://contraponto.jor.br/tribunal-de-contas-do-parana-faz-auditoria-sobre-populacao-de-rua/",
+    "notaResumo": "VI",
+    "notaLink": "VI"
+   }
   ]
  },
  {
   "id": 18,
-  "data": "2026-04-17",
+  "dataHora": "2026-04-17 12:45",
   "auditor": "Nayara do Amaral Carpes",
   "prompt": 13,
+  "metadados": {
+   "INSERIR_TEMA": "POPULAÇÃO DE RUA"
+  },
   "corretude": 5,
   "legibilidade": 5,
   "restricoes": 5,
+  "comentario": "Sem comentário",
+  "preenchidoViaIa": false,
+  "anexos": [],
+  "promptAvaliado": {
+   "contexto": "No início do estudo preliminar para a auditoria em \"[INSERIR_TEMA]\", é indispensável mapear o \"bloco de constitucionalidade\" e a hierarquia normativa que fundamenta a atuação do gestor público. Preciso identificar as balizas legais que autorizam e limitam a execução da política pública objeto de fiscalização.",
+   "objetivo": "Realizar o levantamento sistemático da legislação federal e estadual do Paraná, aplicável ao tema \"[INSERIR_TEMA]\", abrangendo leis ordinárias, decretos regulamentadores, portarias setoriais e resoluções que detalhem as obrigações e as competências dos órgãos envolvidos.",
+   "fonte": "Portal da Legislação (Planalto), LexML, Sistema de Legislação da Casa Civil do Estado do Paraná, Repositórios de Leis Municipais e sites oficiais das Secretarias de Estado responsáveis pelo tema.",
+   "expectativas": "Uma lista organizada das normas vigentes, destacando o marco legal principal e suas regulamentações infralegais, que permitam ao auditor construir a base jurídica da matriz de planejamento e identificar possíveis desvios de legalidade. Formato da resposta final: tabela (nome do documento + resumo do conteúdo + link clicável)."
+  },
   "documentos": [
-   "VR",
-   "VR"
+   {
+    "resumo": "Institui a Política Nacional de Trabalho Digno e Cidadania para a População em Situação de Rua, ampliando o escopo da política para trabalho, renda e qualificação profissional, com adesão federativa.",
+    "url": "https://www12.senado.leg.br/noticias/materias/2024/01/17/politica-nacional-para-populacao-em-situacao-de-rua-agora-e-lei",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Define deveres estatais mínimos no atendimento à população em situação de rua, vedando práticas violadoras e reforçando a obrigatoriedade de ações intersetoriais e emergenciais.",
+    "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6854127",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   }
   ]
  },
  {
   "id": 17,
-  "data": "2026-04-17",
+  "dataHora": "2026-04-17 12:40",
   "auditor": "Nayara do Amaral Carpes",
   "prompt": 1,
+  "metadados": {
+   "INSERIR_TEMA": "POPULAÇÃO DE RUA"
+  },
   "corretude": 5,
   "legibilidade": 5,
   "restricoes": 5,
+  "comentario": "Sem comentários",
+  "preenchidoViaIa": false,
+  "anexos": [],
+  "promptAvaliado": {
+   "contexto": "Sou um auditor público responsável pela fase de planejamento e estudo preliminar de uma fiscalização cujo tema principal é \"[INSERIR_TEMA]\". Para construir uma matriz de planejamento sólida, preciso compreender a fundo a política pública que sustenta as ações do objeto auditado.",
+   "objetivo": "Localizar portais de cursos de capacitação e escolas de governo (como Escolas de Contas ou ENAP) que ofereçam treinamentos específicos sobre o tema. O foco é identificar materiais de apoio, cartilhas e manuais didáticos que sintetizem as diretrizes e a legislação da política pública em questão.",
+   "fonte": "Plataformas de ensino de órgãos de controle, repositórios de escolas de administração pública, sites de Ministérios setoriais e Secretarias de Estado.",
+   "expectativas": "Uma lista de links para repositórios de cursos ou documentos de apoio pedagógico que apresentem, de forma clara, o histórico, os objetivos e o arcabouço normativo da política pública auditada. Formato da resposta final: tabela (nome do documento + resumo do conteúdo + link clicável)."
+  },
   "documentos": [
-   "VR",
-   "I"
+   {
+    "resumo": "Curso administração pública",
+    "url": "https://www.escolavirtual.gov.br/curso/149/",
+    "notaResumo": "VR",
+    "notaLink": "VR"
+   },
+   {
+    "resumo": "Curso da Fio CRUZ",
+    "url": "https://www.fiocruzbrasilia.fiocruz.br/populacao-em-situacao-de-rua-5a-oferta/",
+    "notaResumo": "I",
+    "notaLink": "I"
+   }
   ]
  }
 ]
