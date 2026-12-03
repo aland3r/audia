@@ -206,3 +206,39 @@ ul { list-style: none; margin: 0; padding: 0; }
   .detalhe-nome { font-size: 28px; }
   .acoes-fixas { padding-right: 0; }
 }
+
+/* Lista de Prompts (Frame 119, nó 176:1788): conteúdo de 1321px, filtros 476px + 45px + lista 800px */
+.pagina-lista { min-height: 100vh; display: flex; flex-direction: column; align-items: center; }
+.lista { width: 100%; max-width: 1401px; padding: 8px 40px 64px; display: flex; flex-direction: column; gap: 43px; }
+.lista-titulo { margin: 0; font-size: 42px; font-weight: 500; line-height: normal; color: #393939; }
+.lista-corpo { display: flex; gap: 45px; align-items: flex-start; justify-content: center; }
+.filtros { width: 476px; flex: none; display: flex; flex-direction: column; gap: 32px; }
+.filtros-titulo { margin: 0; text-align: center; font-size: 24px; font-weight: 400; line-height: 23px; letter-spacing: 0.48px; }
+.filtros-conteudo { display: flex; flex-direction: column; align-items: flex-start; gap: 56px; }
+.filtros-grupos { width: 100%; display: flex; flex-direction: column; gap: 40px; }
+.filtro-grupo { display: flex; flex-direction: column; gap: 16px; }
+.filtro-titulo { margin: 0; color: var(--preto); }
+.filtro-chips { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.filtro-chip { display: flex; align-items: center; justify-content: center; padding: 8px 16px; border-radius: 88px; background: #e3e3e3; color: var(--preto); font-size: 17px; line-height: 23px; letter-spacing: 0.34px; white-space: nowrap; }
+.filtro-chip:hover { background: #d6d6d6; }
+/* Marcado: mesmo cinza do prompt selecionado (o Figma ainda não tem a variante do chip) */
+.filtro-chip[aria-pressed="true"] { background: var(--cinza-sel); color: var(--branco); }
+.botao-contorno { display: flex; align-items: center; justify-content: center; padding: 8px 32px; border: 1px solid var(--titulo); border-radius: 4px; color: var(--titulo); font-size: 20px; line-height: 23px; letter-spacing: 0.4px; white-space: nowrap; }
+.botao-contorno:hover { background: #f2f2f2; }
+.lista-prompts { flex: 0 1 800px; min-width: 0; }
+.lista-prompts-itens { gap: 12px; }
+a.prompt { color: inherit; text-decoration: none; }
+.lista-vazia { margin: 0; padding: 20px 0; font-size: 17px; line-height: 23px; letter-spacing: 0.34px; color: var(--titulo); }
+@media (max-width: 1100px) {
+  .filtros { width: 340px; }
+}
+@media (max-width: 900px) {
+  .lista { padding: 8px 16px 48px; gap: 32px; }
+  .lista-titulo { font-size: 32px; }
+  .lista-corpo { flex-direction: column; align-items: stretch; gap: 32px; }
+  .filtros { width: 100%; }
+  .filtros-titulo { text-align: left; }
+  .filtros-conteudo { gap: 32px; }
+  .filtro-chip { white-space: normal; }
+  .lista-prompts { flex: none; }
+}

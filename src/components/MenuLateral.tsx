@@ -3,7 +3,12 @@ import { X } from "@phosphor-icons/react";
 import { inerte } from "./inerte";
 import type { Usuario } from "../types";
 
-const opcoes = ["Demandas", "Prompts", "Avaliações"];
+// Avaliações ainda não tem tela.
+const opcoes = [
+  { nome: "Demandas", href: "#/" },
+  { nome: "Prompts", href: "#/prompts" },
+  { nome: "Avaliações", href: undefined },
+];
 
 interface Props {
   aberto: boolean;
@@ -35,9 +40,9 @@ export function MenuLateral({ aberto, usuario, onFechar }: Props) {
           <X size={24} color="#ffffff" />
         </button>
         <ul className="menu-lateral-opcoes">
-          {opcoes.map((o) => (
-            <li key={o}>
-              <a href="#" onClick={(e) => e.preventDefault()}>{o}</a>
+          {opcoes.map(({ nome, href }) => (
+            <li key={nome}>
+              <a href={href ?? "#"} onClick={(e) => (href ? onFechar() : e.preventDefault())}>{nome}</a>
             </li>
           ))}
         </ul>
